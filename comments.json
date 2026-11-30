@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-11-27",
+    "points": [
+      {
+        "type": "주의",
+        "tag": "EUDR 산림전용",
+        "title": "EUDR, 12월 30일부터 통관 단계 요건 적용 — 수출기업 준비 필요",
+        "body": "EUDR 대기업 적용(12월 30일)이 한 달 앞으로 다가온 가운데, 적용 개시와 함께 EU 수출 물품의 통관 신고에 실사선언 참조 등 새로운 세관 요건이 도입된다는 보도가 나왔습니다. 제품 범위 지정부터 실사 준비까지 다룬 로펌 안내 자료도 이어졌습니다. 고무·목재 등 대상 원자재가 들어가는 제품을 EU로 수출하는 기업은 통관 서류 준비 상황을 확인해 보시기 바랍니다.",
+        "refs": [
+          {
+            "t": "EUDR, 12월 30일부터 수출업체에 새 세관 요건 도입",
+            "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUt3azliejdhQ0xNZkJjd2hibU16S09xN3hoTXR0SnZWNUE4elhEc1BrVG1vSnlLWEhWV0JFaEdHbWNEQ0ZQLWoyQTRSOUpqUjlRczdiMFp5YjVpSjA2UXU5VXRkMGljVmdxbDhoVS1haV9GQWhObF9qSmpvdmt2Z1VhbmdVTG1sWkNralJNTFk0eDhLZDFPU25QTzhpT1NiTGs5aWE1T254OFo4SnhrRElEa0o5OUxUSm1URnoyT2VaNk04MENDRGNFSlpsUjQ?oc=5",
+            "s": "Canadian Biomass Magazine",
+            "d": "2026-11-27"
+          },
+          {
+            "t": "제품 범위 지정부터 실사까지 — EUDR 준비 안내",
+            "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQlFwTWEwRk1Dd0hDNmQ0TENwWVMwTDVUSW5Hemc5STRTVThMR3VCb1c1cGptM3lXZ3k5X1N1N0NJTk95TUUydVV2TGN0aTlxajBVeTViaWN2MzZTdEdYUnBJZWFORTNmQTZUZnhWaFNpLWFsTkVUaFI4XzdscHVsREx6M2JHUlM5LTZCNFRPYmpVazRwc2k5QkZhRno5WUd3b0ZkdmwydllCVnR6cW5rVThaUmZNbjZxcnF1TkZKaFRjSVlibnVMOWJfa2hUc1RJcGhjOWsyMkpPLUNXTm12MjRBUGRrOWM?oc=5",
+            "s": "Norton Rose Fulbright",
+            "d": "2026-11-23"
+          }
+        ]
+      },
+      {
+        "type": "권고",
+        "tag": "CBAM 탄소국경",
+        "title": "EU, CBAM 인증서 거래·연간 정산 일정 확정 보도",
+        "body": "EU가 CBAM 인증서 거래와 연간 정산(컴플라이언스) 일정을 설정했다는 보도가 나왔습니다. 노르웨이·아이슬란드의 2027년 1월 CBAM 편입과 관련해 알루미늄 수입 기준(50톤)을 다룬 보도도 있었습니다. EU에 철강·알루미늄 제품을 수출하는 기업은 2027년 본격 시행기의 인증서 구매·정산 일정을 미리 확인해 두시기 바랍니다.",
+        "refs": [
+          {
+            "t": "EU, CBAM 인증서 거래·연간 정산 일정 설정",
+            "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczQ5T3BPVFpxeWVCMGM5Y1JWQ2Q3VmxlOUFFdnRNZ3UtbUZGMjM4dTNSbUYtLUtpS1dFem8xWFNENzVZOXNaRDVtZlM2dVJka09nSlg1VS01S1MxcFBhbS1FMk43MVM1WEJjaDhnOVc3ZlpsSkxUa01JLUZOdnR0QXdkNU5PRFI4M0ZIOUR2NVRnbUdzU0hVd2t3?oc=5",
+            "s": "Carbon Herald",
+            "d": "2026-11-27"
+          },
+          {
+            "t": "노르웨이·아이슬란드, 2027년 1월부터 CBAM 적용 — 알루미늄 50톤 기준",
+            "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmFabUhSYzBGX1d0czEyNVZQLXlDZEZ2UDhCeHBLMUVsRk42VU1MSldOcHNISXBOY3pkNDhUWlFHU2hIRElIbmQ5RmwwdU9HcXczTHlnSlpBeFBXNUlQck9ySjlXalZOQzBib2pPNk9FdG5zc1VfeGNLQ0oxRWpRS2M5RlJzWEQxU09DU0ZnZ2w0RGwtNVRFT3MxTS1WcndQbk1qWWVmN1RPUkE2alJ3RHJUc0dPZ1BfVkJwRi1OYXJWbHp5S0hoWmtB?oc=5",
+            "s": "AL Circle",
+            "d": "2026-11-24"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "탄소·기후",
+        "title": "EU, 플러그인 하이브리드 배출 등급 업데이트 2030년까지 연기 추진 보도",
+        "body": "EU가 플러그인 하이브리드(PHEV)의 배기가스 배출 등급 산정 방식(유틸리티 팩터) 업데이트를 2030년까지 연기할 예정이라는 보도가 나왔습니다. 확정 시 완성차의 차종 운영 전략과 전동화 일정에 영향을 줄 수 있는 변화로, 관련 부품을 공급하는 기업은 후속 확정 여부를 지켜볼 만합니다.",
+        "refs": [
+          {
+            "t": "EU, PHEV 배출 등급 업데이트 2030년까지 연기 예정",
+            "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
+            "s": "Reuters",
+            "d": "2026-11-28"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "택소노미",
+        "title": "집행위, 택소노미 기술심사기준 간소화 위임법 채택",
+        "body": "집행위가 EU 택소노미(녹색분류체계)의 기술심사기준을 단순화하는 위임법 2건을 채택했다고 발표했습니다. 지속가능성 보고·공시 부담을 줄이는 Omnibus 간소화 흐름의 하나로, 부품사에 직접 적용되기보다는 고객사·금융권의 보고 환경 변화로 참고할 만합니다.",
+        "refs": [
+          {
+            "t": "집행위, 택소노미 기준 간소화 위임법 채택",
+            "u": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+            "s": "ESG Today",
+            "d": "2026-11-27"
+          },
+          {
+            "t": "위원회, EU 택소노미 간소화 개정 기준 채택",
+            "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNi00UXF3c0JzanFsamk5dzE0R0RiYmE0ZUs0bEdjbUtxbWozQlhkcDlvRWtmN2gzakY4ck10dmwtSU9UQWFXNXJpLXNCRWE5U2NaazZKQ19FUDJqcHh4R2xtMWxqcC03dG00cGxlSEJhTE9UNjhPRjlIQm9sakdOT0RZd1pYWWlQbjl4N2NkcWh5QXlPUnBDYjFoWnRfLVNRajJURUo2cWNjZw?oc=5",
+            "s": "Global Regulation Tomorrow",
+            "d": "2026-11-27"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-20",
     "points": [
       {
