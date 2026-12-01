@@ -133,8 +133,8 @@ a { color: inherit; }
 .a-more:hover { color: var(--urgent); }
 
 /* ── 페이지 헤더 ───────────────────────── */
-.phead { background: var(--nav); color: var(--nav-ink); padding: 44px 0 40px; }
-.phead h1 { margin: 0; font-size: 2.5rem; line-height: 1.18; font-weight: 800; letter-spacing: -.032em; }
+.phead { background: var(--nav); color: var(--nav-ink); padding: 48px 0 46px; }
+.phead h1 { margin: 0; font-size: 2.6rem; line-height: 1.18; font-weight: 800; letter-spacing: -.034em; }
 @media (max-width: 640px) { .phead h1 { font-size: 1.9rem; } }
 .phead p { margin: 11px 0 0; color: var(--nav-sub); font-size: 1.02rem; max-width: 60ch; }
 .gen-line { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; font-variant-numeric: tabular-nums; }
@@ -664,6 +664,20 @@ footer .fn { margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--na
   .navlinks { gap: 16px; }
   .phead h1 { font-size: 1.45rem; }
   .seg button { padding: 10px 10px; font-size: .85rem; }
+}
+
+/* ── 브릿지 아치 모티프 (재단 로고의 교량 형태 — 상단 네이비 밴드 공통) ── */
+.phead, .dhead {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 230' fill='none'%3E%3Cpath d='M30 172h840' stroke='%237fa4c4' stroke-opacity='.15' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M120 172C240 44 660 44 780 172' stroke='%237fa4c4' stroke-opacity='.28' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right -80px bottom -16px;
+  background-size: 760px auto;
+}
+@media (max-width: 640px) {
+  .phead, .dhead {
+    background-size: 520px auto;
+    background-position: right -210px bottom -52px;
+  }
 }
 
 /* 인쇄 시에만 표시되는 재단 로고 */
