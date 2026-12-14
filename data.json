@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T23:25:05Z",
+ "generated": "2026-12-14T07:14:50Z",
  "comments": [
   {
    "date": "2026-11-27",
@@ -1250,7 +1250,7 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlJKSGtIT0pJWDdkSmNoeVVScW5TUkpYWm5VODF3dzBxVnRGSTl4b1YxaWdZM2Z0OEl1OFJsdHRZUWlzYkZNazF6UWpCZjNiZ3otdF8zWXc3eFU5OUF0M0xfZ3ZDSGVyMkQ4VzBkcDQ5cWxDb3lvLVhZTnVGVzVrOHhuLTdNb3g5a1N2Y3JrQlJCVE44YjBnb3NaRGtZd2RDVGdNWVpxT2Jqa3o2WkxZUktUM0RNcFdHSFNRODM5RTdwNTQ?oc=5",
    "date": "2026-12-13T21:19:03Z",
    "media": "USA Today",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "무역 규정 준수 기록 설립자, 디지털 제품 여권 안내서 발행"
   },
@@ -1260,7 +1260,7 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TQV9qVjByZmloN25MRTNBMnp2OHhSNEt4cENMU0RtX2NZSEllR1k4cU8zLXA1S3N2QmJXQkRYZkp1THFuS3RIelpWYU1zaEpudUhINkFpV0xXblNnNzZpdQ?oc=5",
    "date": "2026-12-13T05:18:26Z",
    "media": "Wood Central",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "미국 대사는 EU 산림전용법이 나무 한 그루도 구할 수 없을 것이라고 말했습니다"
   },
@@ -1270,7 +1270,7 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5YRDhaWkFQQ2RmclJqdWxSNU83OUdwd0VJUlRvT1FxYXlnaVctUi1GT2VJczBkZGtNRWVicHU1QVkwYkNKQXFaMHM5VkxJRm9UNlltY3FfbUgzU19NM01tcXpacW5iVFhuaFRTRTFaWE5mb2NiX0NrVVJDZHFZVDZkeElnSExtYkRDbE9heHlWek5jN0hheFNFdl9feHJCZXhCaUVmcGxCMm9v?oc=5",
    "date": "2026-12-12T17:01:18Z",
    "media": "EY",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "영국 CBAM: 금속, 비료 및 O&G 거래자를 위한 £400m 이상의 연간 질문입니다. EU가 따라한다면 어떨까요?"
   },
@@ -1280,9 +1280,19 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XODhsTnlKdFRUTXltbkRRMXJkdlBWM0ZtdUJEejRXWS1DdDZIUDk5ckFiTjIxUGpYUzVPZ2hvWkVDTzNDZGpYclBhcTV3cDNfN2ZLc0VXTmxhWUlBLVB4eg?oc=5",
    "date": "2026-12-12T04:45:00Z",
    "media": "AZoCleantech",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "낮은 수준의 순환성을 해결하기 위한 섬유별 ESPR 규정, 준비 연구 발표를 통해 한발 더 나아가다"
+  },
+  {
+   "tag": "EUDR 산림전용",
+   "title": "EU opens public registers of laws and certification schemes ahead of deforestation rule",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTVGNDlmMXFLUF9BcEVGRzgyOFdoWGJXYS1SNDA2WEF5SFdMOG1OUmloeWpzdklhVWZyeU5hdG1hOHBLdjV5NDB1dVQxZzU3ckpSLW41eXBHak8yb3c3NG1oTFZKV1ZNZVEzWEhOb1hTTld6Tk5Pc01qOTMzcGNsM0tKZ283WWszZFlPUlBweHRnRzlnaGR3a1JYNFA1emVVVDFTMncwVEtIeURFcEkwOXN6Nm9ydmN3cy1RRU5YZHR0RkIzc3c?oc=5",
+   "date": "2026-12-11T20:05:05Z",
+   "media": "Lesprom Network",
+   "new": true,
+   "alert": null,
+   "title_ko": "EU, 산림전용 규정에 앞서 법률 및 인증 제도의 공공 등록부 공개"
   },
   {
    "tag": "EUDR 산림전용",
@@ -1290,7 +1300,7 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTdkMnZZTjFDeUloZWl2d1VkVXltWG1MN2RCckxpUWdFUTNxZmlnRlgwNjFmSTNOOGUweWdfSGlmX2RSRW9hZzhXTjFXMzVDcXpqQk5ZMlEtckc2NjByX2N0S0xpNUM4bjJFRlNNQV84RXdudk1qb213M2c1VlVFYlhDbi1FUlZKSm0tc1B1dWZMV29uWW5lUF9iX1pIVFBnTkpOem5GYkpkYmJhUHc?oc=5",
    "date": "2026-12-11T16:33:13Z",
    "media": "",
-   "new": true,
+   "new": false,
    "alert": "집행·제재",
    "title_ko": "위원회는 기업의 시행 준비를 돕기 위해 새로운 EUDR 저장소를 개설합니다 - https://environment.ec.europa.eu/index_en"
   },
@@ -1300,7 +1310,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11dVZyMU03MXZNWTkweUlpSGpxSEE5Y0tnT19HblZJT3NhSGlFVXJ3LUl2MWlNbEdSWnVad1YzU2F0ZDFZMHoySUk4NG8zOC1HODkxRzZPa3BkMkZTc1V6ZmZMcTFxU2cwQlJmN3ZB?oc=5",
    "date": "2026-12-11T14:00:06Z",
    "media": "ESG News",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "노르웨이, 아이슬란드 수입업체, 2027년 2월부터 EU CBAM 인증 플랫폼에 접근 가능"
   },
@@ -1310,7 +1320,7 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHAyVXBza0ktUVdNU3oyb2ljU1RfRktsbEtNa3ZSazAtbGRURXZwMXhWRnE0N3VKcnc5emNmM1duRVlhTTROeUo4dnVWUldtNHBTczRaUDhwczVMSVlQbGxOSHdrTVdWVmpzM1NneFJQUS0zRDNlT29kYkdUNWxMeHpHMzJVUnZKLThhQ3YycklGb05BeFlrQ1NZd1d4RzNvVnpuVWlrWmNmbG5teDQ3OS1oRHp2MHRyWlBMN29xRVJDVER6emc?oc=5",
    "date": "2026-12-11T09:00:00Z",
    "media": "Plastics News",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "PPWR 규정 준수를 위해 유연한 포장재를 재설계하는 방법"
   },
@@ -1320,7 +1330,7 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzdZQnJPMkZPZ21fbHhfdFo0NFJCWnljVTV6VklMZTdvdER1WWRsR2dBVkhHUGlhR0ptUWVyeXZfRS1XZl9yYUVwbzFqVTJwNU1uNXQzYUZxT2NDNVFMdjdBeHNUY2NyRXVTVmJWMm1nTnBMSjJLY3NDUmRyS3pUb0xWbGFSVmlNZks2Qk5JU1E5Zw?oc=5",
    "date": "2026-12-11T08:56:17Z",
    "media": "EUROMETAL",
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "의회 위원회는 CBAM, ETS 제안을 승인합니다. 장애물이 남아있다"
   },
@@ -1330,9 +1340,19 @@
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQ3ppa3pvTV96aWtvdTdRcVJFa2hMWmJFeFpfM1N3ZnFWbjd4eWM1VkJ2Z0lONGxjNG81VzVsamowQjJyOWhLMjh6LXpfUEpXWllOUnp6cXlDRGRqUXp0SmRyUmd1aUxrVF9RckNDVmhkRzEtYUR2QXMwYkN5RXNvYU9NOGxrUXZsWkN4b3lnZC1ZRUQ2TVk3UTNaX19Ud3BjNXpqRWQtczg0SXNWVDB3ZDJ6RkdRVkRBMjdUUUdka1lPcVJ5WFZCa3k3b0UzeWJTY0xLRkVuR2k1OG9JQXJyR3BXOEhUYzBfcThaVkQwVm56N1BoWnhzQmUzdXdaTEhnVlE5dzZ0SWQwUGc3R3lmT21B?oc=5",
    "date": "2026-12-10T16:00:00Z",
    "media": "Atalayar",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "유럽의 탄소 경계 조정 메커니즘은 완제품까지 확장되어 공급망에 과제를 제기합니다."
+  },
+  {
+   "tag": "EUDR 산림전용",
+   "title": "15 Countries Fear the EUDR Could Be Policed 27 Different Ways",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5adlhISGwyWmpEQWtCYkFDbWVOUU84UWE3QXFXalY1UUFVR3ZMNmdoTzZWZW90QnVUaExuWVhGOUxKYWNCaWpHYXpJZVVsY1QzcmRNQlJ2a0R0NGtrUVFfT0doWTNrZUtVUzVIam1JTTZFbXQ0b2E2WE93?oc=5",
+   "date": "2026-12-10T13:03:13Z",
+   "media": "Wood Central",
+   "new": true,
+   "alert": null,
+   "title_ko": "15개 국가는 EUDR이 27가지 다른 방법으로 단속될 수 있다고 우려합니다."
   },
   {
    "tag": "PPWR 포장재",
@@ -1340,7 +1360,7 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2VCUGdZTHZiLV9pc0NZYndMLVl3NXR4V01KT1lzSzVCUXZ5SUwzZGQ0Zkc4dmJxbGh4T2xJVDVhbTZJaV81Rzg1aGJnT1hCZ2hZRDNTWjhucnNwVlNGLUhka0ttTGptTm5yUTl0TnhBTk1MOWNsNTNieEhsWFd5ZU0zMnBpZW5OYU5JZk1na3EwTFRkekY1UUh2WVRaNTgzeHc?oc=5",
    "date": "2026-12-10T12:59:17Z",
    "media": "Beauty Packaging",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "PPWR에 따른 화장품 포장 - 유럽의 전문가 견해"
   },
@@ -1350,7 +1370,7 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGYzeV9uc2xFUlNSSTNOYzdTQWo3XzBhYWstbXNQRDh4TnY3SzhEN0RraktuX3pBTWN1Ykl2WVhNZ2QwSGJJVHhBWlV0VUpYb1RvRWNldThrNEJpbTgwRFAxZVE3OWp3SFNPTXE2WlpSbkREcjFBekt3TGpuSnhLVU5zaUdQNlNWY0dzOWROUlNwY3g4Snp0Wmx3LXRONXpxNkE?oc=5",
    "date": "2026-12-10T12:58:48Z",
    "media": "NewClimate Institute",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "블로그: CBAM에 수치 입력: 수익을 추정하는 새로운 도구 도입"
   },
@@ -1360,7 +1380,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGVZejZmZmVzTEtjMFJ4ekZEX0FYVUtHZVU0RjBpWEMwR25BaWNiUkJkVTFLa080YjhxakdxNWlpS0M2bHlCMWZ3a1B1WjE4M2hSb3lvM3hUY3Ruc05kSkV6M202RjJEN3ViX3p4dXdvdEtjd0lqcWh1dE5ydlhSTEdPSFhyWlhTeUdxbGJJeFd2QWIwWWlMWWdGdFo?oc=5",
    "date": "2026-12-10T12:48:31Z",
    "media": "",
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "CBAM 다운스트림 확장 - 3대 결론에 대한 ACEA의 반응 - ACEA - 유럽 자동차 제조업체 협회"
   },
@@ -1370,7 +1390,7 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFpzOHVYZU1Nd3BfNnlEbTcxY3JjUlQzTnFZWTBJX2FJNUdpeXUzRzFwSkVCTFc2RkVXa0pta2o1Zm5ndGdBWTJINUZrbzlQbGJZb1lhQ3FlVGRmYzJNNUd6ZnJTckFKdDNkVlNHZ0lRaDRBRXhFN3hNUTdiVDBXb1lTaHY4WlJ0UFBqWHlIWWVTWTJxNko0?oc=5",
    "date": "2026-12-10T11:03:00Z",
    "media": "Modern Restaurant Management",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 포장 및 폐기물 감소 규칙 이해"
   },
@@ -1380,7 +1400,7 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWkzWFVLTjZ4NEt6d0J0MnJEbkRFY0FRRnhORWtlODFoRWZMN3JZYmE2bGdaaU9zYUJGQzZ4SXgwX0g2Vm9DUE9WeDdFb0ktWV82T0w4cEQ4UWl5b0VoSWIwV2ZJZFFwWWRxRXI0bDhsdm1BODFaeVRpejQtMEhYUTBvbjRILVU?oc=5",
    "date": "2026-12-10T10:01:05Z",
    "media": "Packaging Europe",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "PPWR: 규제 불확실성으로 인한 비용 증가"
   },
@@ -1390,7 +1410,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVERxQXdmbHg4NHg4MjlEMnFKUERhMVZFQ2pEVUVkcW83VFRkclk0MHBMSkM3dGpuaEZNV1puRDIxbDI1dmF5Wl9aSWJwQUo1Y2hGOENCLXZQMVhPZ2NnTEdCT2w3ek1wVUU3dWFsdUZ6VGFZQ0U5Rk5ER0J3WnF4SUF6QWxBeWFsYzZQRUV4RDNPcVVfOWpWWmZ0WGR1eHJDZklz?oc=5",
    "date": "2026-12-10T08:00:00Z",
    "media": "DHL",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 산림전용 규정(EUDR): 홍콩 수출업체를 위한 가이드"
   },
@@ -1400,7 +1420,7 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YY0RjbGRBcEU1aFNiWUV1em15YXhqdU5TTVhfWW16cVdJWDFDWnIxZ3loclIwTWdQUEs1RlFIekdDSzd2a0JFcGVLeTZubGNQeVNwV1dBU2d3bnprcjUyekhyRFpYd0Rr?oc=5",
    "date": "2026-12-10T02:37:00Z",
    "media": "",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "산림전용 없는 시장을 위해 페루는 어떻게 커피와 코코아를 준비할 수 있습니까? - 산림뉴스, 국제임업연구센터"
   },
@@ -1410,9 +1430,19 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkRYaFdJY0c5UGRQOHgzbWUyZWZ3NERXZTktaFYtdjh6T1RkRm8tU0F1YjJjRTZFRW1oNkc4dkxoaHBfVF85OWNjWVlMT1FVQy1YN0docEJJTExqSWtfRVBYaHZfQ0g0a2FPY21ZckFGT09rZ3FxQ1hxRUxSUVh4LW85eHNFeXpZaXJ6UXoyRUJuazZBV2hfT1ZDMVZzd0d4c2E4QU5LUk1UdGF4SUJqT3kwbDE2b3o5VlVQTjh3Yk5CNWoxVDVQdkF6WlEtQXJwZXIzZXRNRUpVQUI3MW8tWQ?oc=5",
    "date": "2026-12-09T19:52:06Z",
    "media": "Forkliftaction",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "2027년 EU 배터리 여권 의무사항: 산업용 리튬 배터리 수출을 위한 규정 준수 분수령"
+  },
+  {
+   "tag": "EUDR 산림전용",
+   "title": "EU Deforestation Regulation: new certification repository and clarification on waste exemptions ahead of application",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMFRwZjZpRlRLVUFmcU5oNldDMlRrTWhjMFJfbTN6SlRoQnlDbGpaN01DZWRfcENxc1o3eEZ3MUQxa3ZvYkF4emw1eHlzeXVuaVFUdUtVSFRqc1UzMmhkMHROa3JNeUxzMFhzWl9ad3hocW15UGc3SmQtUDNBa3BEZXkwYW1BNThoc25TU01rLVNmMTRyejVSS01VMGNURFlSRVZVam1ocEljdVNhTWh1LXROYi03M2pNZnpmSHhZRzllb1FGWGs2ZUplLWFuU1lv?oc=5",
+   "date": "2026-12-09T12:56:11Z",
+   "media": "Linklaters",
+   "new": true,
+   "alert": "일정·범위 변경",
+   "title_ko": "EU 산림전용 규정: 새로운 인증 저장소 및 신청 전 폐기물 면제에 대한 설명"
   },
   {
    "tag": "CBAM 탄소국경",
@@ -1420,7 +1450,7 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
    "date": "2026-12-08T14:23:25Z",
    "media": "Environment, Land & Resources",
-   "new": true,
+   "new": false,
    "alert": "일정·범위 변경",
    "title_ko": "유럽이사회와 의회, EU CBAM 범위를 다운스트림 제품으로 확장하기로 합의"
   },
@@ -1430,7 +1460,7 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZTMzdUNXdYazhFMldBa3A1UUZGdXZBWFVXSjhDNXliMHJfbk9ZYWNpMHEwMDBLMW1rSVRiaU5kMGwtTE1KMmszQV9zdUtBd0g3X1BfOTNsMmhzTTVFVDVVV3pONFNLdkRTeDlTX0Y3WlZHNmJTcElNNzJ4Z1dFNkVGeVlFcmFyWS12aXlmZXlsQlpDSXc?oc=5",
    "date": "2026-12-08T12:32:14Z",
    "media": "Engineering.com",
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "Subaru, EU 차량에 Siemens 디지털 제품 여권 채택"
   },
@@ -1440,7 +1470,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVdqSFAzWUtvdGtGU1FaVjFVUWgwRWxkeEhIVlhOZXlhd25uQWJ5djEta2RCejZ2V29mQjczU1dlTS1iOG9RSGszeGZmZTI0QmhpMlphbTd6bnpNN3JxWVZmUGtFVXhHY21kNU1NV0hCNXU4N3Y2cVhxSENVRzhsNXotZFd2c3NlbGpxWFIxUWN5RWRTTWo4X1MzRWs?oc=5",
    "date": "2026-12-08T07:00:00Z",
    "media": "Automotive World",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Subaru, EU 판매를 위해 Siemens Digital Product Passport 선택"
   },
@@ -1450,7 +1480,7 @@
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOUR2cmhHbW5Dd0tvVVVjeXdUSFpZTnBXSDVZQV83MWU0MEVfNXdSZWhndU5aTTZuYW9yUW1OUmkxUVF1aW13S29zSjlPbmo3S0IyN3ptczFmb3c1Z0VDd2FmXzNvWFVwRVMwV1drTWdiQ3htdktSM2k0M0FfYXp2X013V3prekNOZ3p0SzhQeW03akJTWEpYLU9JTkhPaU1JZU9TdTBlNHk5bld1NVEtTVI4emt6cFdQQ3ppSEhJMmtIbHlWeWVtWHBuT1NJczNDbHlZWFQwdWduRTFtQVpIZlIwMDRVdXdPUGpnTA?oc=5",
    "date": "2026-12-08T00:13:04Z",
    "media": "Legal 500",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "RED III: EU 프레임워크는 에너지 프로젝트 또는 투자에 어떤 의미를 갖나요?"
   },
@@ -1460,7 +1490,7 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkpjdGdwWVE0WDdsRFE1ZUJfejVUT0tzbnE5S0tOOU5yaGQyODVUbVluWHB6ZERGRk5XR1cwbFo0dE5KQWJUTFRTcmVIV3pVeFJ2M0RPTzNxdlRNYi1IazJIZUtYZEFrb3NZT2xUY3hFSnBvQUgxNzU4T1BVOWE3MURNSnZUb3VvX1E?oc=5",
    "date": "2026-12-07T21:53:54Z",
    "media": "JD Supra",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EUDR 및 UKFRC: 귀하의 비즈니스가 지금 해야 할 일"
   },
@@ -1470,7 +1500,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWpwMEpOY2NROF8tNC1OdGMxUkdEWGE0NWZxVFpmcXQ4SGw0RjdqYlU1MkVJeUFDRUQyTlVDTnAzUHBwTGIzclZXLUVEYVIzSkNRd2N2MjFXWDQ1SFowdjlRcXNEMWFLYVpTXzVlMV85SjZrRVhKRTlVNDQweDhrZnJrUW55RXJBbkhmTUdoR3FqaEhVLVc3Wk9GMFd0dm1PMUNOeA?oc=5",
    "date": "2026-12-07T14:58:19Z",
    "media": "Ecotextile News",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "H&M, 최초 ESPR 공개 세부사항 공개"
   },
@@ -1480,7 +1510,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQW5NU0FWQ2ViZE9wY2h3NTluRDZXWnJjWk9zQWFrM21udXl0OG55U3FSOUgwUS1sYkpzRVBhVERhM2hkaVJGb2lnd2ZPNHcwd1E2Z0hyOHlmdjBqUFhiRjJfS0xCWUZPbklkX2tUd1dQVDVYVjJ5UTZUSEFiUUhhV2NBMkp1UmM0b0Q0d0xRNlBTdFBPRENHNXM0T2RQaG5IaVBwUEExTDFZZEE4WE1nVWdBdzVXeVoydDRfSjJ5S0hEdEE4Ym1oZnFTUWI1VFVsb1RESWs1MWRMQjhxbUcxS2dyWU9pTVE?oc=5",
    "date": "2026-12-07T13:21:28Z",
    "media": "Freshfields",
-   "new": true,
+   "new": false,
    "alert": "일정·범위 변경",
    "title_ko": "CSRD 및 옴니버스 I: 회원국의 전환 모멘텀, 비 EU 그룹에 대한 불확실성 지속"
   },
@@ -1498,7 +1528,7 @@
    "tag": "배터리 규정",
    "title": "Show your passport: EU battery rules add costs and new China tensions",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0gxb051MVZpN0hoOV9NOF9kbXpHa1RBaHpxbE5XQjZxM3hpNVAxVnRwMHdwUjZYcmFseGdJbUp6eVlxOEpPenlOTmcxcEtPdnpJaURuTldGRHNPMGRvTVBMOVlrY2dWTW1wUTBxWHQwZk9COE5ZTUNTQWlfZ1lBWUE1S05UQjBkeUFEVFlRTVF3eGxHY2FPNUxEQVljTTQ1M1RoS0c5aGdNYlRyZ3lzbU1pQWRXZzVtNnRmOXN4TU9Ndjlvd1BRVndjUG5SQmFMX0s40gHTAUFVX3lxTE5NM1ZtVUt1bVh0cmMzSWJzb0tURG9IMUJxSThkckFKeUxneS1zWHc3YWZmanZLZURfcTFOY1M1aHRCUkVyWU4zSGNWbmdibXotSVFkTnVDUnpOYk13SW9GN2FDTDJhVEZydm1HOUhNM3o1NGwyUVBJNTNPTlo3VUpZMnpTeGJFOVYySUVrR1Q4THFySk9mVFp2dlV5dXV5cjRUWVdaV0lIQ1VyMElhRjJORFF2NXkxLWlqOXFGWkFXRTBLRGZYQk96ZVBsU0t4YnpPc28?oc=5",
-   "date": "2026-12-05T07:00:08Z",
+   "date": "2026-12-05T08:00:00Z",
    "media": "South China Morning Post",
    "new": false,
    "alert": null,
@@ -1650,7 +1680,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkJmczc1XzFETVB4eFh3SEtaY1VBU1VxWDhGZl9OMFRBT1hZY0F3aUNkUHNxWER5WENmbmNNZjJXR293bDFBTGt1a19TOU5odDhDRFJ1LVIzeG9tSmtEZDlROVV5UU5jYmlRdmIya2I3MDNIVExBU0NaWG5aMGtwNmJDbmZvVzU1dm5vVkpFZHdkbXRZQUl3bHRtdHM?oc=5",
    "date": "2026-12-03T08:00:00Z",
    "media": "Yahoo Finance",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Sunwoda, 글로벌 배터리 가치 사슬 전반에 걸쳐 투명성과 추적성을 향상시키기 위해 Battery Passport 2.0 출시"
   },
@@ -1723,6 +1753,16 @@
    "new": false,
    "alert": "일정·범위 변경",
    "title_ko": "EU 이사회와 의회는 PPWR의 승인된 대표 규칙을 단순화합니다."
+  },
+  {
+   "tag": "PPWR 포장재",
+   "title": "EU Regulations Round-Up: Article 8 and PPWR",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0QwUlZxdE5MSVJuVTN1NFFFaFRTZmdYUlVGVWNUQmZzb1Y3eTV4bGR3ZjdreV9YR0x6ZW1ReHI4S0xXeUVNVC1xY0pQNHdITFgtVjBCSmUyb3lvY3lfRVRmRkFrTS0tbUlkdWhyTG5hOHpmeDc3QjJhTU1xRHpzbFF1dTl6M1ZEdTVlNm95ak8zSGJGYURYUkU0NG8?oc=5",
+   "date": "2026-12-02T08:00:00Z",
+   "media": "NutraIngredients.com",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 규정 정리: 8조 및 PPWR"
   },
   {
    "tag": "PPWR 포장재",
@@ -2060,7 +2100,7 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTRqMDFmTTV6T2lEdDFIZndYV3I1VDRheGhUaXNMa1ZOQ04xeE5sb2p4TVctMjM1ZmhVTVNuRGJIdWtEYURpWm1HYmpkZXk2ekVtVkVPWEJIZnNaYWVpNGFTeTdrRGx6NmVwWWMzUGtLWF9kT0RzVVN0TWlLaVRuMWphSVU0bkRWbV9LekgzWWNKcG9HSzFYUy02dG8wSmlKcmllOTVTeUhpM0ZKLUkwRktvTWt1VUIxcGtfYVUzMDFXZw?oc=5",
    "date": "2026-11-26T08:00:00Z",
    "media": "The Brussels Times",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 분류 체계 정비를 통해 정밀 조사를 위한 1조 2천억 유로의 녹색 투자가 확정되었습니다."
   },
@@ -2140,7 +2180,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFJ6cXZSNkNTUmVxWHVEVXRyUzg0OU5hdWJQcnI3MEFUbzhPNjByelN5RjdDOEhtb0VVM0xlZjU2RnRFOXRqUW5YUnZhdThYY21xMzZSMTMyZGJGM3VjRzF6bnF3bzVRQVV4T2lnaXJmbDVzNk5mV1BCcUhkM3JyUHpvbmdXYUdwNnF6by1HSWE4azdDcFZIc0dYSzhiZ0NLWEZDNlByYngtV0E?oc=5",
    "date": "2026-11-25T08:00:00Z",
    "media": "William Fry",
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "SFDR 2.0: 정치적 합의로 연말 채택 날짜 결정"
   },
@@ -2260,7 +2300,7 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUREc1BsN0pqNFpuRldfZWVUQ25Kdm10aHRFdlB3U2FPTVRhanhVSFVqNWdIZ1M0WDRVTnpXeFBzVVNNUEFiTndUZXVqSmJvdWdRQ2ZjN2VMSlFPaEJmZ2k5S2xpX2dxOUJRMHp2ZjA0MHdSTjRlRXdRNDJrYVp0MVVsdDVLUEJiNjI0V1F1Mm54ZFRo?oc=5",
    "date": "2026-11-24T00:58:25Z",
    "media": "Global Advisory Experts",
-   "new": true,
+   "new": false,
    "alert": "일정·범위 변경",
    "title_ko": "CSRD 포르투갈 2026: 범위, 마감일 및 단계"
   },
@@ -2390,8 +2430,8 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV1laNzNYQUlfZHFucHZBcGRQVWRoWklzRWpxeDJQc1Q0S25PVWJpMEduREVoRi1HbE9KNkJ0d3NtME4xX003OTZOZEZPbGR2ZllYa25ITEdMMklNU1diQU1lYnFTbWZMZ3Z4ZElZRGZmUEozTlVPcU5YbFhTV0owNmJLdzJYSUt4bTNyYUNxTE90NWgxcnREbW1ldGI5ME4tTVhwZFl4NVJoMWxqOW5velBsRFp1MEVMOUJpd3VtdURaY1ZkTUtKc09mWXhiNWp0eVpuOGVLT3JRdzVBeHVF?oc=5",
    "date": "2026-11-22T01:56:51Z",
    "media": "Norton Rose Fulbright",
-   "new": true,
-   "alert": "채택·의결",
+   "new": false,
+   "alert": null,
    "title_ko": "EU, CSRD 및 CS3D를 개정하는 옴니버스 지침 채택 | 프랑스 | 글로벌 로펌"
   },
   {
@@ -2401,7 +2441,7 @@
    "date": "2026-11-21T23:21:38Z",
    "media": "Norton Rose Fulbright",
    "new": false,
-   "alert": "채택·의결",
+   "alert": null,
    "title_ko": "EU, CSRD 및 CS3D를 개정하는 옴니버스 지침 채택 | 네덜란드 | 글로벌 로펌"
   },
   {
@@ -2565,6 +2605,16 @@
    "title_ko": "SFDR 2.0: EU, 새로운 지속 가능 기금 규칙에 대한 거래 시작"
   },
   {
+   "tag": "그린워싱·표시",
+   "title": "EU greenwashing rules: what the planned withdrawal of the Green Claims Directive means for businesses",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbkJ1cFVFWFlnODVsR3pULWxHa0xvd3hTTnIxcDUxMXhJWHFWQXNMc1p5NEZpLXZaTl9zbnhwVzZyUmFqUnRRZ09KZ2hKOHd6ZDFUSmFwbEtRZnV3VGFVeWVtNndKaHIwZEUtNnVQOW9MX1gwb1J1MW5HZHpXa05ETGZaNnhWRXRtdG45amVuV0JyVkUzY0p2aFNMTlFtM3QybjFRcDl0Y2RkMm9naEF1eXlpWHB3aWV3dDNQRFBZSW5iWk04Ymd4V3ExRlYyMjA?oc=5",
+   "date": "2026-11-20T08:00:00Z",
+   "media": "Linklaters",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 그린워싱 규정: Green Claims Directive의 철회 계획이 기업에 미치는 영향"
+  },
+  {
    "tag": "SFDR 공시",
    "title": "Co-legislators reach agreement on SFDR 2.0",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcndRbjVURndrVWE5TEl0eVhlYlZINTNLZTlWcTExb1ZwNFdxb25xT0ZzdGVnWXBwdlZvZ1hFTEItWUNaRzF0QUxqc0JDTGstNVFEOGcxeXJlQlpuQW83ZUZLaHk2aDE1WDRCeHo4TzdzYU1oUHp4RTBIWTdzdnVqSURNQ2psVFZ4WC0yRmtPdw?oc=5",
@@ -2593,16 +2643,6 @@
    "new": false,
    "alert": null,
    "title_ko": "EU: SFDR 잠정 합의에 도달, Raza Naeem"
-  },
-  {
-   "tag": "그린워싱·표시",
-   "title": "EU greenwashing rules: what the planned withdrawal of the Green Claims Directive means for businesses",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbkJ1cFVFWFlnODVsR3pULWxHa0xvd3hTTnIxcDUxMXhJWHFWQXNMc1p5NEZpLXZaTl9zbnhwVzZyUmFqUnRRZ09KZ2hKOHd6ZDFUSmFwbEtRZnV3VGFVeWVtNndKaHIwZEUtNnVQOW9MX1gwb1J1MW5HZHpXa05ETGZaNnhWRXRtdG45amVuV0JyVkUzY0p2aFNMTlFtM3QybjFRcDl0Y2RkMm9naEF1eXlpWHB3aWV3dDNQRFBZSW5iWk04Ymd4V3ExRlYyMjA?oc=5",
-   "date": "2026-11-20T08:00:00Z",
-   "media": "Linklaters",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU 그린워싱 규정: Green Claims Directive의 철회 계획이 기업에 미치는 영향"
   },
   {
    "tag": "배터리 규정",
@@ -2780,7 +2820,7 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcFZ5YjdIV0FFZDdnalNzQ1FDdkt0R2c1OGlCXzlHX0VhcE1Sd1FIa2VNRjJJNkVzVGxISE82T2M1OU50M0FnUFJqNA?oc=5",
    "date": "2026-11-19T03:01:29Z",
    "media": "Bosch Global",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "보쉬의 CSRD"
   },
@@ -2965,16 +3005,6 @@
    "title_ko": "순환 경제 - https://environment.ec.europa.eu/index_en"
   },
   {
-   "tag": "ESPR 에코디자인",
-   "title": "Public Consultation On Ecodesign Requirements On Product Repairability Under The EU ESPR",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnVLRzZpMVJabXFQb3M3TjhXbm8yb3k2RlJyeUkwS2FRel9zQkZGX1YxQ2MxcnROT0tNT1RLX3RjWDY4eFZUbXIxMEtOMFF4YWJ5bmtpSmxLN21DaUJNVmFpRjBucTBYQnJRQ3E1cUM4T3BnNzdrdTBObXZTZmNKZA?oc=5",
-   "date": "2026-11-13T08:00:00Z",
-   "media": "JD Supra",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU ESPR에 따른 제품 수리 가능성에 대한 에코디자인 요구 사항에 대한 공개 협의"
-  },
-  {
    "tag": "재생에너지 RED",
    "title": "Germany adopts RED III biomass rules",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MHpYd1NrdW9hcU1ObWJ2bUhVRC1BeGJfemZvaXcxU05sQklJejdYWktlcWJ2Rm5vVGhHUWx5RkJ5eE4wU0xCMzAtOFFId3d3ZUNFVDJFbVlfNEdVdzRYZ1NlZndrZ29ad3MzdWN6ZTVlWVpjNnZJbFp4QlY?oc=5",
@@ -2983,6 +3013,16 @@
    "new": false,
    "alert": null,
    "title_ko": "독일, RED III 바이오매스 규정 채택"
+  },
+  {
+   "tag": "ESPR 에코디자인",
+   "title": "Public Consultation On Ecodesign Requirements On Product Repairability Under The EU ESPR",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnVLRzZpMVJabXFQb3M3TjhXbm8yb3k2RlJyeUkwS2FRel9zQkZGX1YxQ2MxcnROT0tNT1RLX3RjWDY4eFZUbXIxMEtOMFF4YWJ5bmtpSmxLN21DaUJNVmFpRjBucTBYQnJRQ3E1cUM4T3BnNzdrdTBObXZTZmNKZA?oc=5",
+   "date": "2026-11-13T08:00:00Z",
+   "media": "JD Supra",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU ESPR에 따른 제품 수리 가능성에 대한 에코디자인 요구 사항에 대한 공개 협의"
   },
   {
    "tag": "재생에너지 RED",
@@ -3290,7 +3330,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaUtxRjRwX0M4LWFJY2VfUlVGU3VKUU9JLXhmb2ZnelV4Q25rSHRrUXVkdXhpQWlfRjNDdExkZ2ZXQVdJcV90ZFFWa204bkhsMzlSbmVJclVNMGRoTGdJMndtVGVoZnh5VVZlaTdIaXZOeHdTZVUyWWpmYU1PUi1meDVwYzdiQ2dTUEQ0WXJLaWl6bzhzTjBXVGdWRjNqWFFXWURUNk5mVEl2cElaYnpjMEdUMFdaei10ZEV4U1FIRFhMRngxR1BYV0lrVW5FOExfb0pJWGwxUzd6emZyeldJ?oc=5",
    "date": "2026-11-05T08:06:38Z",
    "media": "Gibson Dunn",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 지속가능 금융 공개 규정 2.0: 가능성 있는 타협과 현재 자본을 조달하는 펀드에 대한 의미"
   },
@@ -3403,16 +3443,6 @@
    "new": false,
    "alert": null,
    "title_ko": "아이소메트릭 CBAM 검증 서비스 출시 - Agg-Net"
-  },
-  {
-   "tag": "PPWR 포장재",
-   "title": "EU Regulations Round-Up: Article 8 and PPWR",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0QwUlZxdE5MSVJuVTN1NFFFaFRTZmdYUlVGVWNUQmZzb1Y3eTV4bGR3ZjdreV9YR0x6ZW1ReHI4S0xXeUVNVC1xY0pQNHdITFgtVjBCSmUyb3lvY3lfRVRmRkFrTS0tbUlkdWhyTG5hOHpmeDc3QjJhTU1xRHpzbFF1dTl6M1ZEdTVlNm95ak8zSGJGYURYUkU0NG8?oc=5",
-   "date": "2026-11-03T10:27:40Z",
-   "media": "NutraIngredients.com",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU 규정 정리: 8조 및 PPWR"
   },
   {
    "tag": "CSDDD 공급망실사",
@@ -5886,16 +5916,6 @@
   },
   {
    "tag": "그린워싱·표시",
-   "title": "EU’s New Greenwashing Rules Put Fashion’s Sustainability Claims in Crosshairs",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnVyNnFRSUZYNzlGV2dORzJJUUx4R2lvRnBkdEZyRTRHOXhFRTR4em1aSDd2aWMxV2dPYUVDaENSQlN0OU54ZjVhcUY1Q3YzNm5HOFpVbWp0QkY0cVNOd25uaVZjUzBEZWt0X3VPN1NIR1FxYXZGRm9hMkRXcDNxZ0E1NDhxMzVER2dELWZSUWpubVZpcHBQQWdsWmF4SmFxaUp2MHo1bUlJdw?oc=5",
-   "date": "2026-09-25T07:00:00Z",
-   "media": "WWD",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU의 새로운 Greenwashing 규정은 패션의 지속가능성 주장을 십자선에 넣습니다"
-  },
-  {
-   "tag": "그린워싱·표시",
    "title": "With New EU EmpCo Rules, Greenwashing Moves From Reputation Risk to Compliance Risk",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDhBX2V6X3dCYnFqTkRvVV9yeEd2bUJUSWlpTDdVZUh0bjRKd2syWDYyWTk2bXJvakdBT0VVb19Jd1IyV1lvdl9QSWVYZmQwcGNLREZTNXFUWmtkRFlQQkU0UXpmZjl2MnMyR3d3YkJEaU84Q1hJcUh6MTRNWlFMdGpGNi02M3REdGltZG44aTB1WmlDNXhSZDkyd3ZrTUg3TmdVd3pvN00tdXlPQVlJTG5R?oc=5",
    "date": "2026-09-25T07:00:00Z",
@@ -5903,6 +5923,16 @@
    "new": false,
    "alert": null,
    "title_ko": "새로운 EU EmpCo 규칙을 통해 Greenwashing은 평판 위험에서 규정 준수 위험으로 이동합니다."
+  },
+  {
+   "tag": "그린워싱·표시",
+   "title": "EU’s New Greenwashing Rules Put Fashion’s Sustainability Claims in Crosshairs",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnVyNnFRSUZYNzlGV2dORzJJUUx4R2lvRnBkdEZyRTRHOXhFRTR4em1aSDd2aWMxV2dPYUVDaENSQlN0OU54ZjVhcUY1Q3YzNm5HOFpVbWp0QkY0cVNOd25uaVZjUzBEZWt0X3VPN1NIR1FxYXZGRm9hMkRXcDNxZ0E1NDhxMzVER2dELWZSUWpubVZpcHBQQWdsWmF4SmFxaUp2MHo1bUlJdw?oc=5",
+   "date": "2026-09-25T07:00:00Z",
+   "media": "WWD",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU의 새로운 Greenwashing 규정은 패션의 지속가능성 주장을 십자선에 넣습니다"
   },
   {
    "tag": "CBAM 탄소국경",
@@ -6120,7 +6150,7 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRlN2U1R6TDRULXdTQ2hpVC1INWozYnZidzc4VGgzRHpldDUyZy02eWlHbVF5N0lnS1Y4RmZhXzQ4M0xkR2RwNmRQRUFnVGlDbzYxTnlZOFlXZEU3UGktaGlmblB0R09QeDdTTGFIWnpPYXBJSG9CVzhfWGhMOW10ZnVZdU5iR0R0TkEtcXRvYWhrYUs1S2k4N1NrWlZ3QV9XMG5UeGtTYmZHUzhoU2JJOE1KOUZDOGZFZVVPcmVwb0M0OVNKYWJSYmh0MUxTcldqN1dwQndKLXRxOGJXNlppelU2Yw?oc=5",
    "date": "2026-09-23T07:00:00Z",
    "media": "Hydrogen Insight",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "'6년의 노력을 낭비하지 마세요' | 녹색 수소 산업은 EU가 RFNBO 목표에 확고한 입장을 취할 것을 요구합니다."
   },
@@ -7050,7 +7080,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkc0NlZFRVRNMUY3a0hhY0t5WDZyaWhQMDQzTUxaSjdRLVo3T2ZTSU1YeHVPUWFCbTZST3Nta2M5Sl9xX3VIRUdhem5WTDh2UmpqQTJmVm5FVGNaWVV3NTFIM3NDblVlVHVjZ2NlWHZzMnppbndzLU44SktzbGZTT3pRZw?oc=5",
    "date": "2026-09-07T07:00:00Z",
    "media": "Sustainable Views",
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "CSDDD 에코 기업 로비 캠페인에 대한 미국의 요구"
   },
@@ -7305,16 +7335,6 @@
    "title_ko": "PPWR이 발효됨에 따라 PET 산업에 미치는 영향"
   },
   {
-   "tag": "ELV 폐차·순환",
-   "title": "The EU End-of-Life Vehicles Regulation (ELVR) and the Automotive Industry",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU1VuNDdBY1ZSbnE1LWF0WTZhc292d2RjNld3cmNmNE5GcmF0LUtXNUJaOC10czR2bGFaVEV3eWtEVFVMRF9EYS1nWG1VNDVCUDdUU0t4WlJlbmJGMGU3cnBVVEdsbHhOT3d3MHF0UVBTMzF4ZVYxWVppVHdtcy1ES1l1REhPOWNyVG5YWUVGS21lVjFKd3hOUkFFZmRDb1UwX1VmR2d1ZHR3eGV0MXNLWk9jLTNzMDROblZNeUVTUmlNN1lOckRQWXJ1LTNHUDJsWEE?oc=5",
-   "date": "2026-09-01T07:00:00Z",
-   "media": "Taylor Wessing",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU 폐자동차 규정(ELVR)과 자동차 산업"
-  },
-  {
    "tag": "재생에너지 RED",
    "title": "RED III Drives Renewable Fuel Adoption in European Shipping",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0pHMjcxa3dMNlZ6Znp6dVNTNHRzV2MtSmV4OFBwUDFETGlCbWVjSHp1SGlMREtTeTZaT0VtTTdWZ21lcXdQclY2bjc5SzJRdnhrN2NmaDVlTC1mRGoxYzVQdlM5VWZob2xBMnpJQ2RTdFZFeTB4d0lHdWhvekhzdzRON3VqWFhVNmZseVlWaXVFa21WN0lpemJwNjA?oc=5",
@@ -7323,6 +7343,16 @@
    "new": false,
    "alert": null,
    "title_ko": "RED III, 유럽 해운에서 재생 가능 연료 채택 추진"
+  },
+  {
+   "tag": "ELV 폐차·순환",
+   "title": "The EU End-of-Life Vehicles Regulation (ELVR) and the Automotive Industry",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU1VuNDdBY1ZSbnE1LWF0WTZhc292d2RjNld3cmNmNE5GcmF0LUtXNUJaOC10czR2bGFaVEV3eWtEVFVMRF9EYS1nWG1VNDVCUDdUU0t4WlJlbmJGMGU3cnBVVEdsbHhOT3d3MHF0UVBTMzF4ZVYxWVppVHdtcy1ES1l1REhPOWNyVG5YWUVGS21lVjFKd3hOUkFFZmRDb1UwX1VmR2d1ZHR3eGV0MXNLWk9jLTNzMDROblZNeUVTUmlNN1lOckRQWXJ1LTNHUDJsWEE?oc=5",
+   "date": "2026-09-01T07:00:00Z",
+   "media": "Taylor Wessing",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 폐자동차 규정(ELVR)과 자동차 산업"
   },
   {
    "tag": "택소노미",
@@ -7555,16 +7585,6 @@
    "title_ko": "Azeraluminium은 글로벌 공급이 부족함에 따라 유럽에서 거점을 찾고 있습니다."
   },
   {
-   "tag": "ELV 폐차·순환",
-   "title": "EU End-of-Life Vehicles Regulation enters into force",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUJnc0tPVmdzbnVydXNLYVRzUXdRRkhLTUVjSGs5RkJJbmViak1DbGZhbmYweklab0Jpa290dERkT2RGVm9VYThrVFg4TVpyWUV5RmtyQWZwamp1cVRzT2JGZm9ybnBDaDJ0ay1lVmRMeE1mNk5Nd2ZHdFpmNHV3U24zU3pYSnh1b1ROS2ZQMzNza2tmSkdza1Y5S0YyQnFPRzBCWjFhclJkUl9Jd1prcGxfaw?oc=5",
-   "date": "2026-08-26T07:00:00Z",
-   "media": "Automotive Logistics",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU 폐자동차 규정이 발효됩니다."
-  },
-  {
    "tag": "CSDDD 공급망실사",
    "title": "WWF's response to the open consultation on CSDDD guidance",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX20wMHF6MTVRSVhTV3AxdG9xYllHWDBGeXdjV0FmRVBzeDE2dExrdExmX09OcjlkTmpRM3lKeXZxUzNmaTBzMFYyS3ZjcHE4X3pmbWtfdmpOdmdGT19ldFQ5ZWVIdFpYb0V4R1IzYzlZdG9nUzQzby1yRDROWWZFTmlJRVZ0elNReUFVeGJR?oc=5",
@@ -7573,6 +7593,16 @@
    "new": false,
    "alert": null,
    "title_ko": "CSDDD 지침 공개 협의에 대한 WWF의 반응"
+  },
+  {
+   "tag": "ELV 폐차·순환",
+   "title": "EU End-of-Life Vehicles Regulation enters into force",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUJnc0tPVmdzbnVydXNLYVRzUXdRRkhLTUVjSGs5RkJJbmViak1DbGZhbmYweklab0Jpa290dERkT2RGVm9VYThrVFg4TVpyWUV5RmtyQWZwamp1cVRzT2JGZm9ybnBDaDJ0ay1lVmRMeE1mNk5Nd2ZHdFpmNHV3U24zU3pYSnh1b1ROS2ZQMzNza2tmSkdza1Y5S0YyQnFPRzBCWjFhclJkUl9Jd1prcGxfaw?oc=5",
+   "date": "2026-08-26T07:00:00Z",
+   "media": "Automotive Logistics",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 폐자동차 규정이 발효됩니다."
   },
   {
    "tag": "배터리 규정",
@@ -8515,6 +8545,16 @@
    "title_ko": "EUDR이란 무엇입니까? 일본 기업이 EU 산림전용 규정에 대해 알아야 할 사항"
   },
   {
+   "tag": "강제노동",
+   "title": "EU Forced Labour Regulation – Key takeaways from the European Commission's June 2026 guidelines",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFpiSWJacHBnMVpYaE9LaWxtOFZmUjRtVEVKZVJOamdnQ1VGNE1rOF9VMHVJck1uU2NxaXFRSjV4N19zd0ZwSHNvTjcyZlJLczRxU1Zaei0zXzZ6dFRPQmd3VWd5eHBDOWZqaVpXYmdKalc1MjVTbnFaUDdJdWZjQ2pTN251WXowdjRUdmtOSlhHYnFBLWRtdW90MWh5Z1ppTWFuZVNGM1I4NWZ1Nl9wSkd0MFZIR29Bdy1qUmphY0s1RE1BaWhF?oc=5",
+   "date": "2026-08-12T07:00:00Z",
+   "media": "Hogan Lovells Cadwalader",
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 강제노동 규정 – EU 집행위의 2026년 6월 지침의 주요 내용"
+  },
+  {
    "tag": "PPWR 포장재",
    "title": "EU Packaging and Packaging Waste Regulation Begins to Apply August 12, 2026; Public Comment Opportunities Underway",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdzN1YjRqTURWbVV2WThEYlpsamI2WGNkX3pqNFVWTG9IYzZBLTlkNS1kSVhodDhfT3dtQmlGWGF6cF9kVXk5YnM4VV9wOFZjSEdqdkxtcnJhcFllRXFWSklZNWRzWGh1UUdaMkpWQlQ2elBwQ1RzV0VKZk1QU1EyZlVWODJMRDZzY1FpdExnN2RqZmdhUVE1eENZSFdkOElYTm5xcVVWM1NwTWp5MUFJQ2N6MDdXeDJhY3hnMG56bEJiTXdjZFlMbnAxQ1FiYS1t?oc=5",
@@ -8543,16 +8583,6 @@
    "new": false,
    "alert": null,
    "title_ko": "EU 자동차 재활용 규정이 8월 13일 발효되어 순환성이 강화됩니다."
-  },
-  {
-   "tag": "강제노동",
-   "title": "EU Forced Labour Regulation – Key takeaways from the European Commission's June 2026 guidelines",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFpiSWJacHBnMVpYaE9LaWxtOFZmUjRtVEVKZVJOamdnQ1VGNE1rOF9VMHVJck1uU2NxaXFRSjV4N19zd0ZwSHNvTjcyZlJLczRxU1Zaei0zXzZ6dFRPQmd3VWd5eHBDOWZqaVpXYmdKalc1MjVTbnFaUDdJdWZjQ2pTN251WXowdjRUdmtOSlhHYnFBLWRtdW90MWh5Z1ppTWFuZVNGM1I4NWZ1Nl9wSkd0MFZIR29Bdy1qUmphY0s1RE1BaWhF?oc=5",
-   "date": "2026-08-12T07:00:00Z",
-   "media": "Hogan Lovells Cadwalader",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU 강제노동 규정 – EU 집행위의 2026년 6월 지침의 주요 내용"
   },
   {
    "tag": "PPWR 포장재",
@@ -9665,16 +9695,6 @@
    "title_ko": "EU 산림전용 규정: 위원회는 2026년 12월 적용일보다 앞서 단순화 패키지를 발표했습니다."
   },
   {
-   "tag": "ELV 폐차·순환",
-   "title": "FEAD: End-of-Life Vehicles Regulation must drive demand for post-consumer recycled materials",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblh3WmZ3Ujd1N1VIcHdPcl9naWpERGh4S0xFTGp5eTVlRlctbXV1VVdwSkFuT2FMVzhmWmZ4cnVfY2UwY1VRUlZNVmlvaWpQdEtSWXlXWWMxOVlpbkFGZzYtZGRab2JnYXlnWVVDZmh2MlR3RzM0blprYzVjNTFHOXprN1pTMjV1OEhnbFcyQ0h3Tzc2VDU3UmdtUXRaWnJUYmVZakFObmRsNEZOVklseWxHUHRlWTVhMXU1YTZuNHY?oc=5",
-   "date": "2026-07-01T07:00:00Z",
-   "media": "Auto Recycling World",
-   "new": false,
-   "alert": null,
-   "title_ko": "FEAD: 수명이 다한 차량 규제는 소비자 재활용 재료에 대한 수요를 촉진해야 합니다"
-  },
-  {
    "tag": "강제노동",
    "title": "The EU Forced Labour Regulation",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZcjQ4c1RsTUY5NjBZWWhFSHB5Z2Mxa1VubEF2TldLNFczWGNCdlVmUEsxRGh3SXBtbURrZkJYOWZLXzJaNVp6dDAyZWVtYXB3akc5My1TTUhBLUxmZEs2RFVQcHY1M0ZiWERFUjc1NUk2ZWwxZnFmaHpQZTY?oc=5",
@@ -9683,6 +9703,16 @@
    "new": false,
    "alert": null,
    "title_ko": "EU 강제노동 규정"
+  },
+  {
+   "tag": "ELV 폐차·순환",
+   "title": "FEAD: End-of-Life Vehicles Regulation must drive demand for post-consumer recycled materials",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblh3WmZ3Ujd1N1VIcHdPcl9naWpERGh4S0xFTGp5eTVlRlctbXV1VVdwSkFuT2FMVzhmWmZ4cnVfY2UwY1VRUlZNVmlvaWpQdEtSWXlXWWMxOVlpbkFGZzYtZGRab2JnYXlnWVVDZmh2MlR3RzM0blprYzVjNTFHOXprN1pTMjV1OEhnbFcyQ0h3Tzc2VDU3UmdtUXRaWnJUYmVZakFObmRsNEZOVklseWxHUHRlWTVhMXU1YTZuNHY?oc=5",
+   "date": "2026-07-01T07:00:00Z",
+   "media": "Auto Recycling World",
+   "new": false,
+   "alert": null,
+   "title_ko": "FEAD: 수명이 다한 차량 규제는 소비자 재활용 재료에 대한 수요를 촉진해야 합니다"
   },
   {
    "tag": "SFDR 공시",
@@ -10139,7 +10169,7 @@
    "title": "What €1 trillion in EU Taxonomy data reveals about Europe’s transition",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeGRTZ182QUhJekJ6WE51T202LTlUeHFPZW9qZGktZDlKZmlfMW1oemRyVDdIN0I5MHl4OUxnb3Q3Sjh1TWVNVTJuM0hIVnRGLW9BV2dGMmk3ZkRJN2pTeGI1Zi1femhlOW5wMzBld1BRcTNrQWUyR3d6dWpBckRDeDNBNVNFQ2FYeFVZdnpZQjJWTmZQRlBkVE40eTc3eUEwaEhuZmhGTnR5dlkzMi1FdjhWYnd6ejFleEJUNVdBb0c2dl9DbVZTZU1sM3AwcDFkMEdXTQ?oc=5",
    "date": "2026-05-21T07:00:00Z",
-   "media": "Bloomberg",
+   "media": "Bloomberg.com",
    "new": false,
    "alert": null,
    "title_ko": "1조 유로에 달하는 EU 분류 데이터가 유럽의 전환에 관해 밝혀주는 것"
@@ -10775,16 +10805,6 @@
    "title_ko": "제품에 숨겨진 위험: EU 강제노동 규정에 대비하는 방법"
   },
   {
-   "tag": "CSDDD 공급망실사",
-   "title": "FAQs: The EU Corporate Sustainability Due Diligence Directive (CS3D) after the Omnibus revisions",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdlJXTDdRellEWGYtSmdOdnFXcUZINjdnZ0l4M0Qzd0pGLWZvRHplX1ZkRWNTWWt3VFdfejQ3U3V0ekVOeGNYTmpxU1A2SVVjUk5udTljTlFpMUdOOTVYN0wtQTBfNFZqdmVmVnZuYUt4ZWJEa0hEdy1uY1ZFQWFMaVZXaVdBM01MUFlEVmRtNG4yVXN4aWh3SS1YeXNSSU5zYnRJbENLeEdnTmxJRFN1QmhRSFMtQlpHMkdRT1l1eE8xem5MVmx5Zk92cXg3SVA5Zlg4clJsM1ZvcW5ELWJraVpCZGwwZ1FqNU8tWWE1WDhwaUc1b3lr?oc=5",
-   "date": "2026-03-18T07:00:00Z",
-   "media": "Norton Rose Fulbright",
-   "new": false,
-   "alert": null,
-   "title_ko": "FAQ: 옴니버스 개정 후의 EU 기업 지속가능성 실사 지침(CS3D)"
-  },
-  {
    "tag": "택소노미",
    "title": "Court upholds EU Commission green finance label for bioenergy",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHFUeXBucGxKX0gxbUtYRGJVemdRR05SNHBuTUhoem5HUTUyVXBaX0QyN2lETlJjV2V1OHM0cW1VUkZ5QklYa216Tk5ra0QxTjZ2LXNrUTdWX3BFWnBWZ0xyeXZLX3N4QlNxSjVObzFrQ1N0OWJ3NC1lTmVMY3hDXzByVnpsc1ptalBYeUxrQ2planQwcjl3c0NkdHJHT2tiMDRRRFFTMHB0Z2NyQVV0elllU1FwUUlLd2l5eXZEYW8xQ2VQX2lqb0FoVlFRQQ?oc=5",
@@ -10793,6 +10813,16 @@
    "new": false,
    "alert": null,
    "title_ko": "법원, 바이오에너지에 대한 EU 위원회의 녹색 금융 라벨 유지"
+  },
+  {
+   "tag": "CSDDD 공급망실사",
+   "title": "FAQs: The EU Corporate Sustainability Due Diligence Directive (CS3D) after the Omnibus revisions",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdlJXTDdRellEWGYtSmdOdnFXcUZINjdnZ0l4M0Qzd0pGLWZvRHplX1ZkRWNTWWt3VFdfejQ3U3V0ekVOeGNYTmpxU1A2SVVjUk5udTljTlFpMUdOOTVYN0wtQTBfNFZqdmVmVnZuYUt4ZWJEa0hEdy1uY1ZFQWFMaVZXaVdBM01MUFlEVmRtNG4yVXN4aWh3SS1YeXNSSU5zYnRJbENLeEdnTmxJRFN1QmhRSFMtQlpHMkdRT1l1eE8xem5MVmx5Zk92cXg3SVA5Zlg4clJsM1ZvcW5ELWJraVpCZGwwZ1FqNU8tWWE1WDhwaUc1b3lr?oc=5",
+   "date": "2026-03-18T07:00:00Z",
+   "media": "Norton Rose Fulbright",
+   "new": false,
+   "alert": null,
+   "title_ko": "FAQ: 옴니버스 개정 후의 EU 기업 지속가능성 실사 지침(CS3D)"
   },
   {
    "tag": "CSDDD 공급망실사",
@@ -10808,7 +10838,7 @@
    "tag": "CSRD·ESRS 보고",
    "title": "EU Sustainability Reporting Revamp: Key Updates to the CSRD and the CS3D from the Omnibus I Directive",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcnN0STRRMVFGa2ZydHBnN1U3VnJlemhFb2dOeGJ6b1B4MDUwVnk4SFJmWjRxVG9adG5CamlybUlNYUFoNVF4MFlxOUlsalVrdVNqTlZfVXFWR1o3dVlVWEZOdnJySjlxVFd4LUo0WERIbUU3OUstcWFSOFJRT2k2QVBZRnlOZVIzNlhLU1hIdS1hUkVHRnpMcWVTdVNYc3A4Qk12VFJfUlYtR3J3VS1qWlRObG5yVkRMdHlZd0Uyb3o4UVBiYjcwTTRrZU10NXBWN0xtaE11bktkNktibXZFZ0dDaEw?oc=5",
-   "date": "2026-03-10T15:27:01Z",
+   "date": "2026-03-10T07:00:00Z",
    "media": "Crowell & Moring LLP",
    "new": false,
    "alert": null,
@@ -11325,26 +11355,6 @@
    "title_ko": "친환경 주장"
   },
   {
-   "tag": "ELV 폐차·순환",
-   "title": "EU accelerates vehicle recycling with new rules on plastics and producer responsibility",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejM5RC1ycWt1aXNkT0FYSWZVTHNyMzZQQnozZ0gyVGtMWVlCdnlDYzd3cVNsZHpmVndDaFJQU29YWnNHMG5zOTlyQ1h3VEJsTjYyU0tITmVyTVo4ZXZ4czducmo2blBkOEU2cWJQMTBFSjZaWkxONlVadWQwd0pmSmtBendfODNycnBXeDBmYnZxUG9JZFJfMUx3UXhqa3NhdVNF?oc=5",
-   "date": "2025-06-18T07:00:00Z",
-   "media": "Innovation News Network",
-   "new": false,
-   "alert": null,
-   "title_ko": "EU, 플라스틱 및 생산자 책임에 대한 새로운 규정으로 차량 재활용 가속화"
-  },
-  {
-   "tag": "ELV 폐차·순환",
-   "title": "Recycled plastics in cars: why we need an effective, well thought-out ELV regulation - ACEA - European Automobile Manufacturers' Association",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDlrRlhSZ0MtWEN6NlZ3Q212MTQtS2Vab3dvdzI0UTJkd2lhSUcxYzFBeGxQVTBWR1VPbXJreDEybnlLUjhia2R3em1uX0syRVZJT0pkSzQ5cnh3ZjBMNzFUZnlSOEFXMGNFZUQyOWM2WTNnZ3NXWEx2QmtkeXhMZUtCZmxpVXJkaWF5R1FEV2xMU2RjdEY5OGx6WnQwWVBnZ3d5T1FZWXl2Y0d0Yko4?oc=5",
-   "date": "2025-05-12T07:00:00Z",
-   "media": "",
-   "new": false,
-   "alert": null,
-   "title_ko": "자동차의 재활용 플라스틱: 효과적이고 면밀한 ELV 규정이 필요한 이유 - ACEA - 유럽 자동차 제조업체 협회"
-  },
-  {
    "tag": "Omnibus 간소화",
    "title": "European Commission Presents “Omnibus” Simplification Package with Amendments to CSRD, CSDDD, CBAM and Taxonomy",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPN29ZVFZocGdrbF92NWswcUdpZTVqUEc5SC1oYXNPMW91MDlVSmVQSGloMDc5SXB1Uk5yT2I3OTVmbG9aQkdSWWtzUWZlZHJ5ZFRUN3ZQdG9jZDNDaGRaLXc3cHdFd0xkUFl6aWZabldYcS1waEZSUFQ1d0VRNTNPSmE3cXM2QWhzajIxQTZObzBPZXJhWkczTXVvMzBvZ0JmbkxoU0JLc2ZXVjBTSlNCaDN0SVBWT2huSkZyaDdnWjZnQy1QVGt5VE9ONnhmSDNFdW9VWFBCUDlZck5lS3F0SzRBLVh3NjJHNWtCR2ZkZ09FVmdxUnE2MC1rZw?oc=5",
@@ -11401,6 +11411,18 @@
  ],
  "items": [
   {
+   "source": "reuters",
+   "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
+   "date": "2026-12-14T06:34:45Z",
+   "summary": "",
+   "tags": [],
+   "new": true,
+   "alert": null,
+   "title_ko": "영란은행, 이란 전쟁 인플레이션 위험 해소 위해 금리 다시 인상 예정",
+   "summary_ko": ""
+  },
+  {
    "source": "esgtoday",
    "title": "ESG Today: Week in Review",
    "link": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
@@ -11409,7 +11431,7 @@
    "tags": [
     "CSRD·ESRS 보고"
    ],
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "오늘의 ESG: 검토 주간",
    "summary_ko": "이번 주 ESG 뉴스: 대기업의 지속가능성 보고 채택률이 전 세계적으로 80%를 넘어섰습니다. – [...]"
@@ -11424,7 +11446,7 @@
     "CSRD·ESRS 보고",
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "골드만삭스, 7500억 달러 지속가능 금융 목표 조기 달성",
    "summary_ko": "최근 지속가능성 보고서에 따르면 은행은 기후 변화와 소외된 지역사회 지원을 위해 약 7,600억 달러를 지원했습니다."
@@ -11436,7 +11458,7 @@
    "date": "2026-12-11T16:59:00Z",
    "summary": "The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "PepsiCo, 미국 리더십 개편, 공급망 혁신 중단",
    "summary_ko": "Gatorade와 Sun Chips 제조업체는 내부 서한에 따르면 매출 회복에 어려움을 겪고 있어 \"더 빠른 성장\"을 우선시하고 있습니다."
@@ -11450,7 +11472,7 @@
    "tags": [
     "순환경제·폐기물"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "위원회는 인도에 있는 두 개의 선박 재활용 시설을 유럽 목록에 추가할 예정입니다.",
    "summary_ko": "EU 집행위 보도자료 브뤼셀, 2026년 12월 11일 회원국은 오늘 인도에 있는 두 개의 선박 재활용 시설을 유럽 선박 재활용 시설 목록에 추가하려는 EU 집행위의 제안을 지지했습니다."
@@ -11462,23 +11484,9 @@
    "date": "2026-12-11T15:31:57Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "MMG는 앵글로의 브라질 니켈 사업의 최대 3분의 1을 매각할 수도 있다고 소식통은 밝혔습니다.",
-   "summary_ko": ""
-  },
-  {
-   "source": "reuters",
-   "title": "EU ministers set to boost industry support in carbon market review",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalNIbGdNZ0RYdGZoS0tPTnhBWHo0enRiWEh6MzFMWlZQV3I0TFpWclRIUHZINWNGZkk5UFhnMVM5QXFHZ09DbHp0REFJOWV3b053b004MHhybTJsVWlIUHFMS0stZzZMZDdsQkxNWnRfNGdYNFVrLV8yZTFQZWhUN2lTanVxNF9iX01NUnJnQy1LbUkyS1FrZ05ZUXVfVjlCd2JNOEtB?oc=5",
-   "date": "2026-12-11T10:48:07Z",
-   "summary": "",
-   "tags": [
-    "탄소·기후"
-   ],
-   "new": true,
-   "alert": null,
-   "title_ko": "EU 장관들은 탄소 시장 검토에 대한 업계 지원을 강화할 예정입니다.",
    "summary_ko": ""
   },
   {
@@ -11488,10 +11496,24 @@
    "date": "2026-12-11T10:27:18Z",
    "summary": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity […]",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "임팩스 자산운용, 지속가능한 전환에 초점을 맞춘 글로벌 주식 펀드 출시",
    "summary_ko": "영국 기반의 지속가능성 중심 투자자 Impax Asset Management는 Impax Global Systematic Equity의 출시를 발표했습니다. [...]"
+  },
+  {
+   "source": "reuters",
+   "title": "EU ministers set to boost industry support in carbon market review",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalNIbGdNZ0RYdGZoS0tPTnhBWHo0enRiWEh6MzFMWlZQV3I0TFpWclRIUHZINWNGZkk5UFhnMVM5QXFHZ09DbHp0REFJOWV3b053b004MHhybTJsVWlIUHFMS0stZzZMZDdsQkxNWnRfNGdYNFVrLV8yZTFQZWhUN2lTanVxNF9iX01NUnJnQy1LbUkyS1FrZ05ZUXVfVjlCd2JNOEtB?oc=5",
+   "date": "2026-12-11T10:07:56Z",
+   "summary": "",
+   "tags": [
+    "탄소·기후"
+   ],
+   "new": false,
+   "alert": null,
+   "title_ko": "EU 장관들은 탄소 시장 검토에 대한 업계 지원을 강화할 예정입니다.",
+   "summary_ko": ""
   },
   {
    "source": "ec",
@@ -11502,7 +11524,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "NGEU 녹색채권 할당 및 영향 보고서에 대한 질문과 답변",
    "summary_ko": "EU 집행위 질문과 답변 브뤼셀, 2026년 12월 11일 EU가 녹색채권을 발행하는 이유는 무엇입니까? NextGenerationEU(NGEU) 녹색 채권은 투자자에게 기후 및 환경 활동에 대한 자금 조달을 지원할 수 있는 기회를 제공합니다."
@@ -11514,7 +11536,7 @@
    "date": "2026-12-11T09:52:35Z",
    "summary": "European Commission Press release Brussels, 11 Dec 2026 The 2026 edition of the NextGenerationEU (NGEU) Green Bonds Annual Allocation and Impact Report published yesterday shows that funds raised via NGEU Green Bonds are contributing to an estimated 21.8 million tonnes of CO2 equ…",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "NextGenerationEU 녹색채권은 유럽 전역에서 지속가능한 투자를 계속 지원합니다.",
    "summary_ko": "유럽 ​​위원회 보도 자료 브뤼셀, 2026년 12월 11일 어제 발표된 NextGenerationEU(NGEU) 녹색 채권 연간 할당 및 영향 보고서의 2026년판은 NGEU 녹색 채권을 통해 모금된 자금이 약 2,180만 톤의 CO2 배출량에 기여하고 있음을 보여줍니다."
@@ -11526,7 +11548,7 @@
    "date": "2026-12-11T09:18:22Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "미디어 자문 - 2026년 12월 11일 환경 협의회 - 유럽 연합 협의회",
    "summary_ko": ""
@@ -11538,7 +11560,7 @@
    "date": "2026-12-11T08:00:00Z",
    "summary": "Environment Council, 11 December 2026 Council, European Union",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "환경 협의회, 2026년 12월 11일 - 유럽 연합 협의회",
    "summary_ko": "환경 위원회, 2026년 12월 11일 유럽 연합 위원회"
@@ -11550,7 +11572,7 @@
    "date": "2026-12-10T21:28:29Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "메르세데스 이사회, 임원 보너스 삭감을 포함한 노동 계약 승인",
    "summary_ko": ""
@@ -11562,7 +11584,7 @@
    "date": "2026-12-10T19:49:07Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "메르세데스 노동 협정, 관리자들이 보너스 삭감을 수락한 후 최종 장애물 제거",
    "summary_ko": ""
@@ -11576,7 +11598,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "공개 감소, 그린허싱 상승으로 미국의 지속가능한 자산이 20% 감소",
    "summary_ko": "미국 지속가능 투자 포럼(U.S. Sustainable Investment Forum)에 따르면 기업들이 관리 정책 공개와 업무 광고에서 물러나면서 미국의 지속가능한 자산은 2026년 5조 3천억 달러로 감소했습니다."
@@ -11590,7 +11612,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Mars와 Danone, 미국 유제품 공급망의 배출량을 줄이기 위한 새로운 프로그램 출시",
    "summary_ko": "스낵, 식품 및 애완동물 관리 제품 공급업체인 Mars와 식품 및 음료 회사인 Danone USA [...]"
@@ -11602,7 +11624,7 @@
    "date": "2026-12-10T16:29:35Z",
    "summary": "The 60-year-old programs were unconstitutional and “not reasonable, necessary or appropriate for Title VII enforcement,” EEOC Chair Andrea Lucas said Tuesday.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EEOC는 고용주의 연간 인구통계 보고를 종료하기로 투표했습니다.",
    "summary_ko": "EEOC 의장 Andrea Lucas는 화요일에 60년 된 프로그램은 위헌이며 \"제7장 시행에 합리적이지 않거나 필요하지 않거나 적절하지 않습니다\"라고 말했습니다."
@@ -11614,7 +11636,7 @@
    "date": "2026-12-10T16:27:07Z",
    "summary": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards […]",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "IFRS, 제안된 ISSB 성격 보고 요구 사항과 TNFD 권장 사항 비교 발표",
    "summary_ko": "IFRS 재단은 국제 지속가능성 표준을 비교하는 새로운 문서의 출판을 발표했습니다 [...]"
@@ -11626,7 +11648,7 @@
    "date": "2026-12-10T15:08:49Z",
    "summary": "More than 60% of investors expect the U.S. sustainable investing market to grow over the […]",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "투자자의 60% 이상이 미국의 지속가능한 투자 시장이 향후 2년 동안 성장할 것으로 예상합니다: 설문조사",
    "summary_ko": "투자자의 60% 이상이 미국의 지속가능한 투자 시장이 [...]"
@@ -11640,7 +11662,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Bain Capital, 여행 배출가스 문제 해결을 위해 Delta와 SAF 구매 계약 체결",
    "summary_ko": "보스턴에 본사를 둔 투자 회사 Bain Capital과 Delta Air Lines는 [...]에 대한 새로운 2년 계약을 발표했습니다."
@@ -11652,7 +11674,7 @@
    "date": "2026-12-10T11:54:04Z",
    "summary": "Energy transition infrastructure-focused investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has raised […]",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "코펜하겐 인프라 파트너스, 에너지 전환 신용 기금을 위해 25억 유로 모금",
    "summary_ko": "에너지 전환 인프라 중심 투자 관리자인 CIP(Copenhagen Infrastructure Partners)는 오늘 […]"
@@ -11666,7 +11688,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": "집행·제재",
    "title_ko": "캘리포니아는 기업이 준비할 수 있는 더 많은 시간을 제공하기 위해 기업 기후 보고 구제 조치를 확대합니다.",
    "summary_ko": "CARB(캘리포니아 대기자원위원회)는 주의 […]"
@@ -11678,7 +11700,7 @@
    "date": "2026-12-10T09:12:15Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "인도네시아, 주식시장 법집행을 강화하고 위반자에게 불법 이득 반환 명령",
    "summary_ko": ""
@@ -11690,7 +11712,7 @@
    "date": "2026-12-10T09:03:00Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "영국 기상청은 내년이 지구에서 가장 더운 해가 될 것이라고 밝혔습니다.",
    "summary_ko": ""
@@ -11704,7 +11726,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "뉴질랜드 법원, 정부 탄소 목표 계획이 불법이라고 판결",
    "summary_ko": ""
@@ -11716,7 +11738,7 @@
    "date": "2026-12-09T17:38:51Z",
    "summary": "The American automaker has appointed Emily Frascaroli to steer its sustainability strategy. She succeeds Bob Holycross, who will retire at the end of the year.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "포드, 30년 경력의 베테랑을 CSO로 영입",
    "summary_ko": "미국 자동차 제조업체는 지속가능성 전략을 이끌기 위해 Emily Frascaroli를 임명했습니다. 그녀는 연말에 은퇴하는 Bob Holycross의 뒤를 잇습니다."
@@ -11730,7 +11752,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 회원국들은 자동차 CO2 목표에 동의하지 않고 Made in Europe 규칙을 따릅니다.",
    "summary_ko": ""
@@ -11744,7 +11766,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "엄격한 규제 없이는 탄소 포집이 재정적으로 실행 가능하지 않다고 이해관계자들은 말합니다.",
    "summary_ko": "이 기술을 옹호하는 사람들은 CCS가 새로운 가스 화력 발전소에 추가될 수 있다고 말합니다. 그러나 인건비와 장비 비용이 상승함에 따라 미국 내에서 추가 보험료를 지불할 의향이 있는 사람은 거의 없는 것으로 보입니다."
@@ -11756,7 +11778,7 @@
    "date": "2026-12-09T16:43:28Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "뉴스레터: 우쿨렐레 연주자 또는 가죽 형제, 모든 CEO에는 후임자가 필요합니다",
    "summary_ko": ""
@@ -11770,7 +11792,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "논평: 거대 기술 기업은 기후 공개에 대해 무임승차를 받아서는 안 됩니다.",
    "summary_ko": ""
@@ -11784,10 +11806,22 @@
    "tags": [
     "CSRD·ESRS 보고"
    ],
-   "new": true,
+   "new": false,
    "alert": "채택·의결",
    "title_ko": "글로벌 지속가능성 보고 채택률은 대기업 중 83%를 기록했습니다: KPMG 설문조사",
    "summary_ko": "지난 2년간 전 세계적으로 대기업의 지속가능성 보고율이 지속적으로 증가했습니다. […]"
+  },
+  {
+   "source": "reuters",
+   "title": "I Squared, InfraVia to buy Germany's Stroeer in $2.7 bln deal",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2g3R08zRFp6SFhlR0I0SlFqV3ZQcV96Q0RKN1ZiMDhxNmV1ME1PcVBRZTRMbFRrbFhkSWlSRmZnMUlLRzBwTjl0Uml3RXJac2hTOThfMmZBeGpFVTBtVXVHeGJVaXpWSXZkWVB2cWd6Yy01YTV1Z01FQS1wQkJJRzFMaVY2anplazBYMnJhN3hmb3lNUUZyNXJlM1VfbHRrRk1TOTgzZzd0TGoycXBackFGVlE2NE1tRkhzTzVJXzhTdmV2S1hPMm1WN2I?oc=5",
+   "date": "2026-12-09T14:19:46Z",
+   "summary": "",
+   "tags": [],
+   "new": true,
+   "alert": null,
+   "title_ko": "I Squared, InfraVia, 27억 달러에 독일 Stroeer 인수",
+   "summary_ko": ""
   },
   {
    "source": "esgtoday",
@@ -11796,7 +11830,7 @@
    "date": "2026-12-09T13:43:07Z",
    "summary": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a […]",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Rivan, 저비용 합성 연료 공급망 구축을 위해 1억 달러 모금",
    "summary_ko": "합성 연료 하드웨어 제조업체인 Rivan Industries는 […]"
@@ -11808,7 +11842,7 @@
    "date": "2026-12-09T08:00:00Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "에너지 전환 크레딧이 아시아가 석탄 사용을 줄이는 데 도움이 될 수 있습니까?",
    "summary_ko": ""
@@ -11820,7 +11854,7 @@
    "date": "2026-12-08T19:02:00Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "EU 의원들은 영국의 EV와 아시아 자동차 부품을 'Made in Europe'으로 간주합니다.",
    "summary_ko": ""
@@ -11834,7 +11868,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "HSBC, 출장 탈탄소화를 위한 SAF 프로그램 출시",
    "summary_ko": "런던에 본사를 둔 이 은행은 영국항공(British Airways), 캐세이퍼시픽(Cathay Pacific), 쉘 항공(Shell Aviation)과 협력하여 지속가능한 항공 연료를 지원하고 비즈니스 항공편과 관련된 배출 문제를 해결하고 있습니다."
@@ -11848,7 +11882,7 @@
    "tags": [
     "순환경제·폐기물"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "캐나다의 경쟁 규제 기관, 폐기물 관리 회사 GFL의 동료 인수 조사",
    "summary_ko": ""
@@ -11860,7 +11894,7 @@
    "date": "2026-12-08T16:33:48Z",
    "summary": "On International Human Rights Day, the Subcommittee on Human Rights will host an event promoting global partnerships and protection for human rights defenders. Subcommittee on Human Rights Source : © European Union, 2026 - EP",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "보도자료 - 세계인권의 날을 맞아 고위급 정치적 대화",
    "summary_ko": "세계인권의 날을 맞아 인권소위원회는 글로벌 파트너십과 인권운동가 보호를 촉진하는 행사를 개최할 예정이다. 인권 소위원회 출처 : © European Union, 2026 - EP"
@@ -11872,7 +11906,7 @@
    "date": "2026-12-08T16:32:00Z",
    "summary": "The agency is emphasizing alternative arrangements advisers can make with their clients, including abstaining from votes or adopting pass-through voting policies.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "SEC: 투자 자문가가 모든 위임장에 투표할 필요는 없습니다.",
    "summary_ko": "기관은 투표를 기권하거나 통과 투표 정책을 채택하는 등 자문가가 고객과 함께 할 수 있는 대안 조치를 강조하고 있습니다."
@@ -11884,7 +11918,7 @@
    "date": "2026-12-08T16:20:00Z",
    "summary": "The embattled AI chip maker notified the Securities and Exchange Commission of its inability to file its 10-Q on time in a filing late Friday.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Nvidia는 중요한 약점을 공개하고 10-Q를 연기합니다",
    "summary_ko": "궁지에 몰린 AI 칩 제조업체는 금요일 늦게 10-Q를 제때에 제출할 수 없다는 사실을 증권거래위원회에 통보했습니다."
@@ -11896,7 +11930,7 @@
    "date": "2026-12-08T14:00:00Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "뉴스레터: UN 물 정상회담이 물 안보에 큰 파장을 일으키다",
    "summary_ko": ""
@@ -11910,7 +11944,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "탄소 시장 검토를 위한 EU 초안 타협안, 항공 연장 중단",
    "summary_ko": ""
@@ -11922,7 +11956,7 @@
    "date": "2026-12-07T23:57:59Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "포드, 브롱코에 대한 미국 소송으로 타격, 이스케이프 SUV 리콜",
    "summary_ko": ""
@@ -11936,7 +11970,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "유럽의회, ETS 검토를 위한 협상 입장에 동의",
    "summary_ko": ""
@@ -11948,7 +11982,7 @@
    "date": "2026-12-07T19:16:30Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "초점: First Quantum, 정치적, 환경적 우려로 인해 파나마 광산을 재개하기 위한 조치를 취함",
    "summary_ko": ""
@@ -11962,7 +11996,7 @@
    "tags": [
     "탄소·기후"
    ],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "보도 자료 - MEP는 2030년 이후 EU 탄소 시장에 대한 위원회 계획을 재구성합니다.",
    "summary_ko": "월요일, 의회 환경위원회는 EU 경쟁력을 강화하고 2040년 기후 목표를 달성하기 위해 EU 배출권 거래 시스템 개혁을 지지했습니다. 환경, 공중 보건 및 식품 안전 위원회 출처: © European Union, 2026 - EP"
@@ -11974,7 +12008,7 @@
    "date": "2026-12-07T17:00:00Z",
    "summary": "The Federal Trade Commission alleged the e-commerce company deceptively marketed certain products as meeting responsible sourcing thresholds, among other violations.",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "Shein은 공급망, 면화 원산지 주장에 대해 1억 달러 규모의 FTC 합의에 직면해 있습니다.",
    "summary_ko": "연방거래위원회(Federal Trade Commission)는 전자상거래 회사가 특정 제품을 기만적으로 판매하여 책임 있는 소싱 기준을 충족하는 등의 위반 행위를 주장했습니다."
@@ -11986,7 +12020,7 @@
    "date": "2026-12-07T01:47:13Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "혼다의 주가는 베테랑 엔지니어 시카마(Shikama)가 사장으로 선출된 후 2.3% 상승",
    "summary_ko": ""
@@ -21481,7 +21515,7 @@
    "date": "2026-05-12T07:00:00Z",
    "summary": "",
    "tags": [],
-   "new": true,
+   "new": false,
    "alert": null,
    "title_ko": "독점: Meta 직원들이 미국 사무실에서 마우스 추적 기술에 반대하는 시위를 벌였습니다.",
    "summary_ko": ""
