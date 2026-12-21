@@ -1,5 +1,193 @@
 [
   {
+    "date": "2026-12-18",
+    "points": [
+      {
+        "type": "주의",
+        "tag": "EUDR 산림전용",
+        "title": "EUDR, 12월 30일 적용 개시 — 집행위 공식 확인",
+        "body": "집행위원회가 산림전용 규정이 연말부터 적용된다고 공식 확인했습니다. 적용 품목과 영향을 정리한 해설 보도가 이어졌고, 미국 농무부(USDA)가 자국 목재 수출을 이유로 완화를 요구했다는 보도도 나왔습니다. 대상 원자재가 들어가는 제품을 EU로 수출하는 기업은 적용 개시 전 마지막 점검이 필요합니다.",
+        "refs": [
+          {
+            "t": "집행위, 산림전용법 연말부터 적용 공식 확인",
+            "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWU5jRm93R0FldHlIQVB6V3R1clVCdWxlVlFVZ1gzanBPQVRCYzVrMXRJQjlBREJJTVBnc01XSVI4UVMwb1Nkei1EVGlwWmFtUGtkMWlvcTBHUFJRNXdlSmQ1cU5NSk5pTC1jVy05UXNOZHpGM0hoSmJENUFGLTFXbHN4elJLMXBHZnQ2ODhFdDVJNjJyeGVhZzg5OE1sdEJ2OGFjMg?oc=5",
+            "s": "EU 집행위",
+            "d": "2026-12-15"
+          },
+          {
+            "t": "EU 산림전용 방지법 해설",
+            "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUdEN1VTUjVEeEVZc2hlTVJhQldYeVQ5UnpyLXpaYklhUGMxZ2J5N1NNTE9KbUZkakowY3huZHYwcjY2S3BpdDNYSEo4SkZEV2hkeWpWQ2dTcXZyeWR2Z0lnUnVVQVZ5VzlqeVpVLVpHLThNXzZrUDRDbzB1UnBNTlFTempQRGt2dXJmN00wQjh4anZvcVNCTU9NeUxrOXBHTkNjZi1VVkVhaEx2eF92YVpsNXhMdi1OY2xUcmNROEc?oc=5",
+            "s": "Reuters",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "USDA, EUDR 완화 촉구 보도",
+            "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcW1ucGlzYVAtcG1QQnk0aW5uTjdWX1BfQ0s1RnVST2lXb1dlV3haVF9hYWlSSUxvekd6dS05Zzh5RzFwd0VEekpoZ0ZxWHFxcWYyWnlqaHRLVkJTTzV5akwyaGxTQ3Ytc3A5V0FDMngxb3IwNkZGVWpseS1LaW5zUmJvWERlTE5LQXFuWDN3QVFTamwzUUxvZXd6aEpCUDczekQ2SUY2eWVMR2pUMmNGZEhiOTU0eU1vNl9JSU9HYWozU0pTem1NczRfZS1admto?oc=5",
+            "s": "Lesprom Network",
+            "d": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "type": "권고",
+        "tag": "배터리 규정",
+        "title": "배터리 여권 의무화 두 달 앞 — 완성차 공급망 준비 점검 보도",
+        "body": "2027년 2월 18일 배터리 여권 의무화를 앞두고 자동차 제조업체의 공급망이 시험대에 올랐다는 보도가 나왔습니다. 해체·재활용 단계에서 여권 정보가 어떻게 쓰일지를 다룬 보도도 있었습니다. 배터리 관련 부품·소재를 공급하는 기업은 완성차로부터의 데이터 제공 요구에 대비해 두시기 바랍니다.",
+        "refs": [
+          {
+            "t": "배터리 여권 마감일, 자동차 공급망 시험대",
+            "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzBkSm1BRGY4OHIxbFZKRy15UG5qN1ZoaDllUms1VnhHd0p3aDM4bXBSRWhraEJUQkZwQkdnVUJOZUZmR3NQTnlOckVmYUFEaDlvck5Ta1hXQTdhNXM0dHEzNldBeUI2WHBEZ2hSSXZVQ293VjFGVkFzRk5fOC1Ec1pJRFViN3E2Z2xtYURjQQ?oc=5",
+            "s": "Automotive News",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "해체업계가 보는 배터리 여권",
+            "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjd2MXNNX29fQTNEdHN0bmFVb2lha29wZFNacEZzbnZ0c1ZGY2FOckJuY0hNZ1RGTTF0YmxXUXlWSGZvN2RsVzYteGw3MDJoZTlQd0NmNEpLbTVJbWFFb2R1VlhVaHlDN1ZIUFNEbzRmOEw4dlRLb093Nnk1TDNfMkJRV0pHVy1leHB3T0J0N0FmSHh5LUxVWEZ0d1JpVmlJUU5PWHFR?oc=5",
+            "s": "Auto Recycling World",
+            "d": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "강제노동",
+        "title": "강제노동 규정, 2027년 12월 적용 — 의무 해설 이어져",
+        "body": "2027년 12월부터 적용되는 강제노동 결부 상품 금지 규정의 새 의무를 정리한 해설 보도가 나왔습니다. 인권 실사와의 연계를 다룬 분석도 있었습니다. 1년의 준비 기간이 있는 만큼 공급망 점검 계획에 참고하시기 바랍니다.",
+        "refs": [
+          {
+            "t": "새 EU 강제노동 규정: 2027년 12월부터 적용되는 새 의무",
+            "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNHemxVT250SjdPY1kwbzh0dUNVVVBRY3B3dHdScjlqQ2pmamRILUdOS2EzWEVmUjlneWlFcFEwb0pmRkdYTTdvS1RUVWFudzV1ZnhsYWQ3SlYxeHZJbTZpQzdrR2VybUY4dXpzYXd0dVdZeGdxazJTYmFmY3dqek9BOGRTRzBNa25MRjlNTUM2UUdPSWFjSzdNYVpVU25UQ284Q3F3Vlo1akhIYWZIdldaaTBLeEZNbUVYOXhkY1Zfb0gteVRz?oc=5",
+            "s": "Global Trade & Sanctions Law",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "인권 실사가 강제노동 규정 준수에 중요한 이유",
+            "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQnBxZzV4RWFQc0hKSlJIYjVfQmFLbDVxVTVEaGVoMTUwZ3ROc2h4dFhpMUVPcjRWYjRheFZSU2IxZ2pPWUdWcUplbkJKeVBfcVFrUHRPUXBISllPWjJjc1pscDN1c3BTdXhSLW9fdFpnOXFSM0toY2dVNmE1TzE1bzM5dmFTdXRLcWl6X0p1Z0c5T1NWLW0zeURzLU01X3VJQ3psNHdxa1VJblVsbGFn?oc=5",
+            "s": "Shift",
+            "d": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "PPWR 포장재",
+        "title": "2030년 일회용 포장 제한, 의견 수렴 개시",
+        "body": "집행위원회가 2030년부터 적용되는 특정 일회용 포장 제한에 대한 의견 수렴을 시작했습니다. 순환경제법이 PPWR·폐차 규정에 생산자책임(EPR) 개혁을 가져온다는 보도도 있었습니다. 부품 출하 포장에 영향이 있을 수 있어 후속 절차를 지켜볼 사안입니다.",
+        "refs": [
+          {
+            "t": "위원회, 2030년 일회용 포장 제한 의견 수렴 개시",
+            "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1NlNUs5UVA4b01PZFNLYm5rZTljbDJEdjZkcG01dHpyY0JnU0ZjMUhiaDIyUVFhNEV4c0FGV1VFWnFxV0NTMzdFNFdOWW0wYkVnNnVlR2I0WWpRV3RJZElkVGpqY19XMnZ3YXJkWTRmUUdiSW9SQ01NTnNpZ1hWcUZMc3VvQzZBRnZqNjRENEFiR1hUWEFMbTJ3NlpYRmJOS2dOc0pfQ1NPNTk3?oc=5",
+            "s": "EU 집행위",
+            "d": "2026-12-18"
+          },
+          {
+            "t": "순환경제법, PPWR·ELVR에 EPR 개혁",
+            "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3VqYmNVeWNvRmZJcEpYaUNWNFJlalJmaWxhVVhqaHdZR0l2VURwUmQ1M2pxa0xBelJuQUhtNjlDMW05TU1qdHNGTnNpRWw3YUptWDNVMVVJZi10SjVtc1dDNEV1THlzRVVZUnA3akN5blYtVlNKc0M1dTdzNjN3X2lxTWVRUmRONnZ4S21mRHFNU0U4NHpkd1VxZld1V0E?oc=5",
+            "s": "Plastics News",
+            "d": "2026-12-15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "points": [
+      {
+        "type": "주의",
+        "tag": "CBAM 탄소국경",
+        "title": "CBAM, 부품 등 다운스트림 제품으로 확대 합의 — 의회 상임위 통과",
+        "body": "유럽이사회와 의회가 CBAM 적용 범위를 다운스트림(하류) 제품으로 확장하기로 합의했고, 11일에는 의회 상임위원회가 CBAM·ETS 개정안을 승인했다는 보도가 나왔습니다. 유럽자동차공업협회(ACEA)도 다운스트림 확장에 대한 입장을 냈습니다. 철강·알루미늄이 들어간 부품을 EU로 수출하는 기업은 확대 대상 품목과 적용 일정을 확인해 보시기 바랍니다.",
+        "refs": [
+          {
+            "t": "유럽이사회·의회, CBAM 범위 다운스트림 제품으로 확장 합의",
+            "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
+            "s": "Environment, Land & Resources",
+            "d": "2026-12-08"
+          },
+          {
+            "t": "의회 위원회, CBAM·ETS 개정안 승인",
+            "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzdZQnJPMkZPZ21fbHhfdFo0NFJCWnljVTV6VklMZTdvdER1WWRsR2dBVkhHUGlhR0ptUWVyeXZfRS1XZl9yYUVwbzFqVTJwNU1uNXQzYUZxT2NDNVFMdjdBeHNUY2NyRXVTVmJWMm1nTnBMSjJLY3NDUmRyS3pUb0xWbGFSVmlNZks2Qk5JU1E5Zw?oc=5",
+            "s": "EUROMETAL",
+            "d": "2026-12-11"
+          },
+          {
+            "t": "CBAM 다운스트림 확장에 대한 ACEA 반응",
+            "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGVZejZmZmVzTEtjMFJ4ekZEX0FYVUtHZVU0RjBpWEMwR25BaWNiUkJkVTFLa080YjhxakdxNWlpS0M2bHlCMWZ3a1B1WjE4M2hSb3lvM3hUY3Ruc05kSkV6M202RjJEN3ViX3p4dXdvdEtjd0lqcWh1dE5ydlhSTEdPSFhyWlhTeUdxbGJJeFd2QWIwWWlMWWdGdFo?oc=5",
+            "s": "ACEA",
+            "d": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "type": "권고",
+        "tag": "EUDR 산림전용",
+        "title": "EUDR 집행 준비 본격화 — 위원회, 저장소·공공 등록부 공개",
+        "body": "집행위원회가 기업의 시행 준비를 돕는 EUDR 저장소를 열었고, 법률·인증 제도의 공공 등록부도 공개됐습니다. 회원국마다 단속 방식이 달라질 수 있다는 우려 보도도 있었습니다. 고무·타이어 등 대상 원자재가 들어가는 제품을 EU로 수출하는 기업은 12월 30일 적용 전에 실사선언 준비 상태를 점검해 두시기 바랍니다.",
+        "refs": [
+          {
+            "t": "위원회, 기업 시행 준비를 돕는 EUDR 저장소 개설",
+            "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTdkMnZZTjFDeUloZWl2d1VkVXltWG1MN2RCckxpUWdFUTNxZmlnRlgwNjFmSTNOOGUweWdfSGlmX2RSRW9hZzhXTjFXMzVDcXpqQk5ZMlEtckc2NjByX2N0S0xpNUM4bjJFRlNNQV84RXdudk1qb213M2c1VlVFYlhDbi1FUlZKSm0tc1B1dWZMV29uWW5lUF9iX1pIVFBnTkpOem5GYkpkYmJhUHc?oc=5",
+            "s": "EU 집행위",
+            "d": "2026-12-11"
+          },
+          {
+            "t": "EUDR 새 인증 저장소·면제 규정 설명",
+            "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMFRwZjZpRlRLVUFmcU5oNldDMlRrTWhjMFJfbTN6SlRoQnlDbGpaN01DZWRfcENxc1o3eEZ3MUQxa3ZvYkF4emw1eHlzeXVuaVFUdUtVSFRqc1UzMmhkMHROa3JNeUxzMFhzWl9ad3hocW15UGc3SmQtUDNBa3BEZXkwYW1BNThoc25TU01rLVNmMTRyejVSS01VMGNURFlSRVZVam1ocEljdVNhTWh1LXROYi03M2pNZnpmSHhZRzllb1FGWGs2ZUplLWFuU1lv?oc=5",
+            "s": "Linklaters",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "15개 회원국, EUDR 집행 방식 차이 우려",
+            "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5adlhISGwyWmpEQWtCYkFDbWVOUU84UWE3QXFXalY1UUFVR3ZMNmdoTzZWZW90QnVUaExuWVhGOUxKYWNCaWpHYXpJZVVsY1QzcmRNQlJ2a0R0NGtrUVFfT0doWTNrZUtVUzVIam1JTTZFbXQ0b2E2WE93?oc=5",
+            "s": "Wood Central",
+            "d": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "ESPR 에코디자인",
+        "title": "스바루, EU 판매 차량에 디지털 제품 여권 채택",
+        "body": "완성차 업체가 EU 규정 대응을 위해 지멘스의 디지털 제품 여권(DPP) 시스템을 도입했다는 보도입니다. 완성차의 DPP 도입은 부품 단위 데이터 요구로 이어질 수 있어, 고객사의 요구 변화를 지켜볼 필요가 있습니다.",
+        "refs": [
+          {
+            "t": "Subaru, EU 차량에 Siemens 디지털 제품 여권 채택",
+            "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZTMzdUNXdYazhFMldBa3A1UUZGdXZBWFVXSjhDNXliMHJfbk9ZYWNpMHEwMDBLMW1rSVRiaU5kMGwtTE1KMmszQV9zdUtBd0g3X1BfOTNsMmhzTTVFVDVVV3pONFNLdkRTeDlTX0Y3WlZHNmJTcElNNzJ4Z1dFNkVGeVlFcmFyWS12aXlmZXlsQlpDSXc?oc=5",
+            "s": "Engineering.com",
+            "d": "2026-12-08"
+          },
+          {
+            "t": "Subaru, EU 판매 차량에 Siemens DPP 선택",
+            "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVdqSFAzWUtvdGtGU1FaVjFVUWgwRWxkeEhIVlhOZXlhd25uQWJ5djEta2RCejZ2V29mQjczU1dlTS1iOG9RSGszeGZmZTI0QmhpMlphbTd6bnpNN3JxWVZmUGtFVXhHY21kNU1NV0hCNXU4N3Y2cVhxSENVRzhsNXotZFd2c3NlbGpxWFIxUWN5RWRTTWo4X1MzRWs?oc=5",
+            "s": "Automotive World",
+            "d": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "type": "참고",
+        "tag": "탄소·기후",
+        "title": "EU, 자동차 CO2 목표·'Made in Europe' 기준 논의 계속",
+        "body": "회원국들이 자동차 CO2 목표에 합의하지 못한 가운데, 의회에서는 영국산 전기차와 아시아산 자동차 부품을 'Made in Europe'으로 인정할지에 대한 보도가 나왔습니다. 아직 확정 전 논의 단계로, 추이를 지켜볼 사안입니다.",
+        "refs": [
+          {
+            "t": "EU 회원국, 자동차 CO2 목표 이견",
+            "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTlUOFRYSG5neUd5a0daelQ4TVRUMkdBU0RLNVUwZi00R0NobTg3cG5HaDdneDEySGFNcnk2SHBCdVdvTms4c2tsUHZEaUVmNFU1ZUMtaVRwQkFTQXoyVDFpWGRFQ01MUXpvWlVDQ0d6UVBKaEk3VFdjbG1TNVRlbDNmLUZmcTlQQ1Y5LUdDbHRKUVhTcC1uWEZONWdTMkFhMUVndWVxX0dDTUxQbHRGZmF5eUt5OFZ2elA2dENR?oc=5",
+            "s": "Reuters",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "EU 의원들, 영국 EV·아시아 부품 'Made in Europe' 간주 논의",
+            "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnhkd25YWnFYdWVkeWt6dTMwS3NoYklXRVpvRXdnUTdINmYzR1c4SUhGLW92R3lBV2d0Smk1aTFzNjBfRVhLME5rVjJvbnI2U0hlbERmaDY0VUVaalVTMTVOdkFFN3U2alYyNDNOeGthX1Q0U2pkanBSOUk2OFhQZGl4eHRlSWpqSzl0ekE2czcyck1hZUt6YTJIdmZlVmV0cm1xMXJwel9aZ3RfMFVKaklEejYzbWJtYk15cWNKeW9fWFNnaUpV?oc=5",
+            "s": "Reuters",
+            "d": "2026-12-08"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "points": [
       {
