@@ -506,6 +506,16 @@ window.ESG = (function () {
 
   /* ── 공통 UI: 네비 신규 점 + 푸터 출처 ── */
   function navInit() {
+    // 자료실 링크: 각 페이지 HTML을 고치지 않고 주간 동향 다음에 삽입
+    const nl = document.querySelector(".navlinks");
+    if (nl && !nl.querySelector('a[href="resources.html"]')) {
+      const a = document.createElement("a");
+      a.href = "resources.html";
+      a.textContent = "자료실";
+      const w = nl.querySelector('a[href="weekly.html"]');
+      if (w) w.insertAdjacentElement("afterend", a);
+      else nl.appendChild(a);
+    }
     // 빨간 점 = 확인 필요 신호가 있을 때만 ('확인 필요' 메뉴에 표시)
     const na = document.getElementById("navAlerts");
     if (na && alertTotal > 0) {
