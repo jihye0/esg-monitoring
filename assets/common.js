@@ -300,6 +300,8 @@ window.ESG = (function () {
       penalty: "미보고·허위보고 시 톤당 과태료(전환기간 10~50유로)가 부과되며, 본격 시행 후 인증서 미제출 시 톤당 100유로 이상의 벌금과 함께 제출 의무가 유지됩니다.",
       guidance: [
         { t: "EU 집행위 CBAM 페이지 (이행규정·산정 방법론)", u: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" },
+        { t: "사업장 배출량 보고 템플릿 V1.0 + 매뉴얼 (2026.12.18 배포)", u: "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en" },
+        { t: "확정체제 기본값·벤치마크 (규정 (EU) 2025/2621 · 정정 2026/1740)", u: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en" },
       ],
     },
     battery: {
