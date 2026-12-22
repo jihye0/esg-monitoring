@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBAM 배출량 보고 템플릿 한국어 안내 | EU ESG 규제 모니터링</title>
+<meta name="description" content="EU 집행위 CBAM 사업장 배출량 보고 템플릿(V1.0, 2026.12.18)의 시트별 역할과 작성 순서, 부품사가 미리 준비할 데이터를 한국어로 정리한 안내">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CBAM 배출량 보고 템플릿 한국어 안내">
+<meta property="og:description" content="시트별 역할 · 작성 순서 · 준비 데이터 체크리스트">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c4568'/%3E%3Cpath d='M6.5 21.5h19M8.5 21.5c1.2-6 4.2-9 7.5-9s6.3 3 7.5 9' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css?v=20261201">
+<style>
+.gd-note{background:#fff;border:1px solid var(--line);border-left:3px solid #1c4568;padding:14px 18px;font-size:.92rem;margin-bottom:28px}
+.gd-step{font-weight:700;color:#1c4568;white-space:nowrap}
+.dtable td small{color:var(--ink-2)}
+.gd-check li{margin-bottom:7px}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <img class="logo-img" src="assets/logo-h-white.png" alt="K-Mobility 브릿지 재단" style="height:21px;width:auto">
+    </a>
+    <div class="navlinks">
+      <a href="index.html">규제 현황</a>
+      <a href="calendar.html" class="hide-m">시행 캘린더</a>
+      <a href="alerts.html" id="navAlerts">확인 필요</a>
+      <a href="weekly.html">주간 동향</a>
+      <a href="resources.html">자료실</a>
+    </div>
+  </div>
+</nav>
+
+<div class="phead">
+  <div class="wrap">
+    <img class="plogo" src="assets/logo-h.png" alt="K-Mobility 브릿지 재단">
+    <h1>CBAM 배출량 보고 템플릿 한국어 안내</h1>
+    <p>EU 집행위가 2026.12.18 배포한 사업장 배출량 보고 템플릿(V1.0 엑셀)과 공식 사용자 매뉴얼을 기준으로, 시트별 역할·작성 순서·미리 준비할 데이터를 부품사 눈높이로 정리했습니다.</p>
+    <div class="gen-line" id="genLine"></div>
+  </div>
+</div>
+
+<div class="wrap" style="padding-top:36px; padding-bottom:10px">
+
+  <div class="gd-note">
+    이 안내는 집행위 공식 문서(<a href="https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en" target="_blank" rel="noopener">템플릿 V1.0 + 사용자 매뉴얼, 2026.12.18</a>)를 재단이 한국어로 요약한 비공식 자료입니다.
+    실제 작성은 영문 원본과 템플릿 내 안내 시트(M_FurtherGuidance)가 기준이며, 본 자료는 법률 자문이 아닙니다.
+  </div>
+
+  <section class="blk">
+    <div class="shead"><h2>1. 이 양식은 무엇이고, 누가 씁니까</h2></div>
+    <table class="dtable">
+      <tr><th>작성자</th><td>EU 밖 생산 사업장의 운영자(operator) — 즉 <b>한국에서 CBAM 품목(철강·알루미늄 부품 등)을 만들어 EU에 수출하는 기업</b>이 자기 사업장의 실측 배출량을 정리하는 양식입니다. EU 수입자가 기본값 대신 실측값으로 신고하려면 이 보고서가 필요합니다.</td></tr>
+      <tr><th>의무 여부</th><td>배출량 산정방법 이행규정(Methodology Act, (EU) 2025/2547) 제10조에 따라 <b>운영자 배출량 보고서 제출은 의무</b>입니다. 작성 후 검증기관(verifier)의 검증을 거쳐 EU의 인가 신고인(수입자)에게 전달됩니다.</td></tr>
+      <tr><th>전달 경로</th><td>① 운영자가 CBAM 레지스트리에 등록된 경우: 레지스트리에 업로드하고 검증기관에 송부 → 검증보고서가 레지스트리에서 생성. ② 미등록인 경우: 검증 완료 후 인증된 검증보고서와 <b>보고서 전체를 수입자에게 직접 전달</b>해야 합니다 — 즉 미등록 운영자는 배출 데이터 전체가 수입자에게 공개되므로, 공개 범위가 민감하면 레지스트리 등록을 검토할 필요가 있습니다.</td></tr>
+      <tr><th>자동 생성물</th><td>입력을 마치면 요약 배출 보고서(SER, Summary_1~4 시트)와 제3국 탄소가격 공제용 CP Interface 시트가 자동 생성됩니다. 수입자가 신고서 작성에 실제로 쓰는 것은 <b>Summary_4_goods</b>(제품별 배출계수 목록)입니다.</td></tr>
+    </table>
+  </section>
+
+  <section class="blk">
+    <div class="shead"><h2>2. 시작 전 확인 — 환경·입력 규칙</h2></div>
+    <table class="dtable">
+      <tr><th>프로그램</th><td>MS Excel 2021 이상, <b>데스크톱 앱 전용</b> (웹 엑셀·모바일 불가). 파일 크기 약 8MB.</td></tr>
+      <tr><th>순환 참조 오류</th><td>열었을 때 "순환 참조" 오류가 흔히 뜹니다 — 고장이 아니라 설계입니다. 옵션 → 수식 → <b>반복 계산 사용</b>을 켜고 최대 변화량 0.001 / 최대 반복 100으로 설정하면 됩니다.</td></tr>
+      <tr><th>입력 언어</th><td><b>영어로만</b> 작성하며 허용 문자도 제한됩니다(영숫자와 . \ - ' " &amp; 만). 한글 입력 불가.</td></tr>
+      <tr><th>색상 규칙</th><td>진노랑 = 필수 입력 / 연노랑 = 선택 입력 / 초록 = 자동 계산 결과 / 빨간 글씨 = 오류. <b>진노랑 칸을 다 채워야 레지스트리 업로드가 됩니다.</b></td></tr>
+      <tr><th>이름 주의</th><td>공정·제품·전구물질 이름은 템플릿이 고유명을 생성해 뒤 시트의 드롭다운에서 참조합니다. <b>앞 시트의 이름을 나중에 바꾸면 뒤 시트 입력이 깨지므로</b>, 입력 전에 이름 체계를 먼저 정하세요.</td></tr>
+      <tr><th>입력 한도</th><td>생산공정 20개 · 공정당 제품 100개(사업장당 500개) · 자체생산 전구물질 200개 · 구매 전구물질 300개.</td></tr>
+    </table>
+  </section>
+
+  <section class="blk">
+    <div class="shead"><h2>3. 시트 한눈에 보기 — A부터 K까지 순서대로 채웁니다</h2></div>
+    <p class="ptext" style="font-size:.92rem">공식 매뉴얼의 원칙은 "<b>A에서 K까지 순서대로</b>"입니다. 예외는 하나 — I 시트의 최종 결과(전구물질 포함 배출량)는 J·K를 채운 뒤에야 완성되므로, J·K를 마치고 I로 돌아와 확인합니다.</p>
+    <table class="dtable">
+      <tr><th><span class="gd-step">A</span> InstData</th><td>사업장 기본 정보 — 보고연도, 운영자·사업장·검증기관 식별 정보. <small>여기서부터 시작합니다.</small></td></tr>
+      <tr><th><span class="gd-step">B</span> EmInst</th><td>사업장 전체의 직접 배출 — 연료·원료(소스스트림)별 사용량과 산정계수. 전환기간 보고와 같은 방식입니다. CBAM 외 제품 생산분의 배출도 여기 포함해 적습니다.</td></tr>
+      <tr><th><span class="gd-step">C</span> Emissions&amp;Energy</th><td>B의 집계 + 사업장 에너지 수지 + 모니터링 계획 요약(자동). CBAM 외 공정 정보만 수기 입력.</td></tr>
+      <tr><th><span class="gd-step">D</span> CN_selector</th><td>취급하는 CN코드마다 "이 사업장에서 생산 / 전구물질로 사용 / 구매" 여부를 선택. 8자리 CN코드 기준이며, 기본으로 62행만 보이니 왼쪽 "+"를 눌러 전체(635행)를 펼칩니다.</td></tr>
+      <tr><th><span class="gd-step">E</span> ProcessConstruction</th><td>CN코드를 생산공정으로 묶는 단계. <b>권장 그룹핑을 그대로 수락(TRUE)하는 것이 기본이고 가장 쉽습니다.</b> 생산 경로(예: 전기로/고로)도 여기서 지정.</td></tr>
+      <tr><th><span class="gd-step">F</span> ConnectInst</th><td>전구물질·열·전력을 주고받는 연결 사업장 목록. <b>공급처를 모르는 구매 자재는 원산국별로 "unknown" 사업장을 만들어</b> 두어야 J 시트에서 그 나라 기본값이 적용됩니다.</td></tr>
+      <tr><th><span class="gd-step">G</span> HeatEF</th><td>공정 밖에서 공급받는 열(중앙 보일러·CHP·외부 수열)의 배출계수. 해당 없으면 가볍게 지나갑니다.</td></tr>
+      <tr><th><span class="gd-step">H</span> ElectrEF</th><td>간접배출(전력)용 전력 수지. <b>철강 제품은 소결광(CN 2601 12 00)만 간접배출 보고 대상</b>이라, 철강 가공 부품만 다루는 사업장은 이 시트 부담이 작습니다. 알루미늄은 간접배출이 해당됩니다.</td></tr>
+      <tr><th><span class="gd-step">I</span> Processes&amp;Products</th><td><b>가장 중요한 시트.</b> 공정별 귀속 배출량(DirEm* 입력, 열·전력은 G·H에서 자동 반영)과 제품 정의 — CN코드, 제품명(선택이지만 수입자 식별용으로 권장), 벤치마크 경로(전기로/고로 등), 생산량(톤). 철강은 합금원소 함량 등 품목별 추가 항목도 여기서 입력.</td></tr>
+      <tr><th><span class="gd-step">J</span> Precursors</th><td>전구물질(투입 소재) — 표1: 자체 생산분, 표2: 구매분·전년 재고. 구매분마다 CN코드·공급 사업장·원산국·구매량과, 공급사의 <b>검증된 실측값(SEEdir·SEEindir·SEFA)이 있으면 실측값, 없으면 기본값</b>을 선택합니다. 2026년 생산분 보고에서는 이전 연도 재고도 2026년 생산으로 간주하고, 구매 전구물질 재고에는 2026년 기본값을 적용합니다.</td></tr>
+      <tr><th><span class="gd-step">K</span> PrecursorAveraging</th><td>같은 CN코드의 전구물질을 여러 곳에서 받았을 때 가중평균 계산. 공정별 소비량만 넣으면 자동 계산됩니다. <small>계산이 수 초 걸릴 수 있고, SharePoint·Teams 폴더에서는 자동 저장을 끄면 빨라집니다.</small></td></tr>
+      <tr><th>Summary 1~4</th><td>자동 생성 — 입력하지 않습니다. Summary_4_goods가 제품별 최종 결과(수입자 전달용).</td></tr>
+      <tr><th>L · M</th><td>보조 도구(CHP 열·전력 분배 계산기)와 상세 영문 가이드. 각 입력 시트에서 M 시트의 해당 절로 가는 링크가 걸려 있습니다.</td></tr>
+    </table>
+  </section>
+
+  <section class="blk">
+    <div class="shead"><h2>4. 부품사가 미리 모아둘 데이터 체크리스트</h2></div>
+    <p class="ptext" style="font-size:.92rem">템플릿을 열기 전에 아래가 준비되어 있으면 작성이 한결 빨라집니다.</p>
+    <ul class="gd-check" style="font-size:.95rem">
+      <li>☐ <b>보고 대상 연도</b>와 EU 수출 품목의 <b>CN코드 목록</b> (8자리 — 수출 신고서·인보이스에서 확인)</li>
+      <li>☐ 사업장의 <b>연료·원료별 연간 사용량</b>과 성분 자료 (B 시트의 소스스트림)</li>
+      <li>☐ <b>공정별 열·전력 사용량</b> (전력은 알루미늄·소결광 관련 시에만 필수)</li>
+      <li>☐ 제품별 <b>연간 생산량(톤)</b> — 수출분만이 아니라 공정 전체 생산량</li>
+      <li>☐ 투입 소재(전구물질) 목록: <b>공급사·원산국·구매량</b>, 그리고 공급사에 요청한 <b>검증된 배출량 값(SEE)</b> — 받지 못하면 기본값이 적용되는데, 기본값은 통상 실측값보다 불리하게 설정됩니다</li>
+      <li>☐ 철강 제품이면 <b>생산 경로</b>(전기로 EAF / 고로 BF-BOF)와 합금원소 함량 자료</li>
+      <li>☐ <b>검증기관(verifier) 선정</b> — 보고서는 검증을 거쳐야 수입자가 쓸 수 있습니다</li>
+      <li>☐ 모니터링 계획 — 배출량을 어떤 방법으로 측정·산정하는지의 문서화 (C 시트 요약에 반영)</li>
+    </ul>
+  </section>
+
+  <section class="blk">
+    <div class="shead"><h2>5. 자주 걸리는 지점</h2></div>
+    <table class="dtable">
+      <tr><th>기본값 vs 실측값</th><td>이 템플릿의 존재 이유가 실측값 신고입니다. 공급망 위쪽(소재사)에서 검증된 값을 못 받으면 해당 전구물질은 기본값 처리되고, 그만큼 완제품의 배출량 수치가 올라가 고객사(수입자)의 비용이 됩니다. <b>소재 공급사에도 같은 템플릿 작성을 요청하는 흐름</b>이 생길 수 있습니다.</td></tr>
+      <tr><th>수치가 이상해 보여도</th><td>I 시트의 결과는 J·K를 다 채우기 전까지는 미완성 수치입니다. 공식 매뉴얼도 "전구물질 입력이 끝나기 전에 결론 내리지 말라"고 명시합니다.</td></tr>
+      <tr><th>시트 보호</th><td>노랑 칸 외에는 잠겨 있지만 비밀번호는 없습니다. 수식 확인이 필요하면 <b>사본에서만</b> 보호를 해제하세요.</td></tr>
+      <tr><th>막히면</th><td>템플릿 안의 M_FurtherGuidance 시트 → 집행위 <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en" target="_blank" rel="noopener">부문별 가이던스(철강·알루미늄 작성 예시 포함)</a> → 그래도 안 되면 집행위 문의처 taxud-unit-c5-cbam@ec.europa.eu. 한국어 해석이 필요하면 재단(<a href="mailto:esg@kmbridge.org">esg@kmbridge.org</a>)으로 문의 주세요.</td></tr>
+    </table>
+  </section>
+
+  <section class="blk">
+    <div class="shead"><h2>원문 자료</h2></div>
+    <table class="dtable">
+      <tr><th>템플릿</th><td><a href="https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en" target="_blank" rel="noopener">사업장 배출량 보고 템플릿 V1.0 + 사용자 매뉴얼</a> — EU 집행위, 2026.12.18</td></tr>
+      <tr><th>산정 규정</th><td><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2547/oj" target="_blank" rel="noopener">이행규정 (EU) 2025/2547 (Methodology Act)</a> — 배출량 산정·보고 방법의 법적 기준</td></tr>
+      <tr><th>더 보기</th><td><a href="resources.html#cbam">실무 자료실의 CBAM 자료 전체</a> · <a href="reg.html?id=cbam">CBAM 규제 상세</a></td></tr>
+    </table>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-h-white.png" alt="K-Mobility 브릿지 재단" style="height:17px;margin-bottom:18px;display:block;opacity:.92">
+    <div class="fl">수집 출처</div>
+    <ul id="srcList"></ul>
+    <div class="fn">
+      <b style="color:#fff">K-Mobility 브릿지 재단 · ESG 규제 대응</b> &nbsp;|&nbsp;
+      문의 <a href="mailto:esg@kmbridge.org">esg@kmbridge.org</a> · <a href="about.html">시스템 소개·수집 방법</a><br>
+      EU 공식 채널(EUR-Lex·집행위원회·유럽의회·이사회)과 전문 매체를 매주 월요일 자동 수집해 정리하며,
+      채택·연기·시행 등 상태 변화 신호가 있는 기사에 「확인 필요」 표시를 합니다.<br>
+      본 자료는 정보 제공 목적이며 법률 자문이 아닙니다. 규제 시행 일정은 2026년 12월 기준으로
+      EU Omnibus 협상 결과에 따라 변동될 수 있습니다.
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/common.js?v=20261208"></script>
+<script>
+(function () {
+  window.ESG.navInit();
+})();
+</script>
+</body>
+</html>

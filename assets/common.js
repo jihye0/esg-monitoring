@@ -301,6 +301,7 @@ window.ESG = (function () {
       guidance: [
         { t: "EU 집행위 CBAM 페이지 (이행규정·산정 방법론)", u: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" },
         { t: "사업장 배출량 보고 템플릿 V1.0 + 매뉴얼 (2026.12.18 배포)", u: "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en" },
+        { t: "보고 템플릿 한국어 작성 안내 (재단 정리)", u: "guide-cbam-template.html" },
         { t: "확정체제 기본값·벤치마크 (규정 (EU) 2025/2621 · 정정 2026/1740)", u: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en" },
       ],
     },
