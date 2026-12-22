@@ -10,6 +10,21 @@
 <meta property="og:description" content="규정 원문·템플릿·가이드라인을 EU 공식 출처로 연결합니다">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c4568'/%3E%3Cpath d='M6.5 21.5h19M8.5 21.5c1.2-6 4.2-9 7.5-9s6.3 3 7.5 9' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css?v=20261201">
+<style>
+.rs-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:36px;align-items:start}
+.rs-menu{position:sticky;top:18px;background:#fff;border:1px solid var(--line)}
+.rs-menu button{display:block;width:100%;text-align:left;padding:12px 16px;border:0;border-left:3px solid transparent;background:none;font:inherit;font-size:.93rem;color:var(--ink-2);cursor:pointer}
+.rs-menu button+button{border-top:1px solid var(--line)}
+.rs-menu button.on{border-left-color:#1c4568;color:#1c4568;font-weight:700;background:#f4f7fa}
+.rs-sec{display:none}
+.rs-sec.on{display:block}
+@media (max-width:860px){
+  .rs-layout{display:block}
+  .rs-menu{position:static;display:flex;flex-wrap:wrap;border:0;background:none;gap:8px;margin-bottom:22px}
+  .rs-menu button{width:auto;border:1px solid var(--line);padding:8px 13px;background:#fff}
+  .rs-menu button.on{border-color:#1c4568;background:#1c4568;color:#fff}
+}
+</style>
 </head>
 <body>
 
@@ -45,7 +60,21 @@
     규제별 배경과 일정은 각 <a href="index.html">규제 상세 페이지</a>를 함께 참고하세요.
   </p>
 
-  <section class="blk">
+  <div class="rs-layout">
+
+  <aside class="rs-menu" aria-label="규제 선택">
+    <button type="button" data-sec="cbam">CBAM 탄소국경</button>
+    <button type="button" data-sec="eudr">EUDR 산림전용</button>
+    <button type="button" data-sec="battery">배터리 규정</button>
+    <button type="button" data-sec="disclosure">CSDDD · CSRD</button>
+    <button type="button" data-sec="flr">FLR 강제노동</button>
+    <button type="button" data-sec="circular">ELV · ESPR · PPWR</button>
+    <button type="button" data-sec="etc">그 밖의 규제</button>
+  </aside>
+
+  <div class="rs-body">
+
+  <section class="blk rs-sec" id="cbam">
     <div class="shead"><h2>CBAM 탄소국경조정제도</h2></div>
     <table class="dtable">
       <tr><th>템플릿</th><td><a href="https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en" target="_blank" rel="noopener">사업장 배출량 보고 템플릿 V1.0 + 사용자 매뉴얼</a> — EU 집행위, 2026.12.18. 역외 생산자가 실측 배출량을 정리해 EU 수입자에게 전달하고 검증에 대비하는 공식 엑셀 양식. 철강·알루미늄 부품 수출기업에 가장 실용적인 자료.</td></tr>
@@ -56,7 +85,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="eudr">
     <div class="shead"><h2>EUDR 산림전용 규정</h2></div>
     <table class="dtable">
       <tr><th>포털</th><td><a href="https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en" target="_blank" rel="noopener">집행위 EUDR 페이지</a> — 가이던스·FAQ, 실사선언(DDS) 정보시스템과 국가별 위험도 분류 안내. 2026.12.30 대·중견기업 적용.</td></tr>
@@ -64,7 +93,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="battery">
     <div class="shead"><h2>EU 배터리 규정</h2></div>
     <table class="dtable">
       <tr><th>가이드</th><td><a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en" target="_blank" rel="noopener">배터리 디지털 제품 여권(DPP) 페이지</a> — 2027.2.18 의무화되는 배터리 여권의 요구 데이터 항목과 준비 안내.</td></tr>
@@ -73,7 +102,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="disclosure">
     <div class="shead"><h2>CSDDD 공급망 실사 · CSRD 공시</h2></div>
     <table class="dtable">
       <tr><th>원문</th><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470" target="_blank" rel="noopener">Omnibus I 본개정 지침 (EU) 2026/470</a> — CSDDD 적용 기준(직원 5,000명·매출 15억 유로)과 CSRD 대상 축소(1,000명·4.5억 유로)를 확정한 개정 원문.</td></tr>
@@ -82,7 +111,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="flr">
     <div class="shead"><h2>FLR 강제노동 결부 상품 금지</h2></div>
     <table class="dtable">
       <tr><th>가이드</th><td><a href="https://eur-lex.europa.eu/eli/C/2026/4637/oj" target="_blank" rel="noopener">집행위 이행 가이드라인 (C/2026/4637)</a> — 2026.9 관보 게재. 실사·협조 요구 수준 등 2027.12 적용 대비의 기준 문서.</td></tr>
@@ -91,7 +120,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="circular">
     <div class="shead"><h2>ELV 차량 순환성 · ESPR 에코디자인 · PPWR 포장재</h2></div>
     <table class="dtable">
       <tr><th>원문</th><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1738" target="_blank" rel="noopener">ELV 규정 (EU) 2026/1738</a> — 2028.9.1 적용. 재생 플라스틱 비율과 탈거 용이 설계 요건의 원문. 이행 안내는 <a href="https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en" target="_blank" rel="noopener">집행위 ELV 페이지</a>.</td></tr>
@@ -100,7 +129,7 @@
     </table>
   </section>
 
-  <section class="blk">
+  <section class="blk rs-sec" id="etc">
     <div class="shead"><h2>그 밖의 규제</h2></div>
     <table class="dtable">
       <tr><th>그린워싱</th><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L0825" target="_blank" rel="noopener">ECGT 지침 (EU) 2024/825</a> — 2026.9.27부터 적용 중인 근거 없는 환경 주장 금지의 원문.</td></tr>
@@ -109,6 +138,9 @@
       <tr><th>RED III</th><td><a href="https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules_en" target="_blank" rel="noopener">집행위 재생에너지 지침 페이지</a> — 2030년 42.5% 목표와 회원국 이행 현황.</td></tr>
     </table>
   </section>
+
+  </div><!-- /rs-body -->
+  </div><!-- /rs-layout -->
 
   <section class="blk">
     <div class="shead"><h2>이용 안내</h2></div>
@@ -142,6 +174,19 @@
 <script>
 (function () {
   window.ESG.navInit();
+
+  // 왼쪽 메뉴: 선택한 규제의 자료만 표시
+  const secs = document.querySelectorAll(".rs-sec");
+  const btns = document.querySelectorAll(".rs-menu button");
+  function show(id, push) {
+    let found = false;
+    secs.forEach(s => { const on = s.id === id; s.classList.toggle("on", on); if (on) found = true; });
+    if (!found) { show("cbam", false); return; }
+    btns.forEach(b => b.classList.toggle("on", b.dataset.sec === id));
+    if (push) history.replaceState(null, "", "#" + id);
+  }
+  btns.forEach(b => b.addEventListener("click", () => show(b.dataset.sec, true)));
+  show((location.hash || "").slice(1) || "cbam", false);
 })();
 </script>
 </body>
